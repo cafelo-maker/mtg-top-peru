@@ -4656,7 +4656,13 @@
   "Ureni of the Unwritten": "front/f/5/f54ecbf1-83df-4486-bd6a-7d1f173b6863.jpg",
   "Valgavoth, Harrower of Souls": "front/8/d/8d7c1f6c-af45-4449-8cf8-e13830b3df8a.jpg",
   "Vivi Ornitier": "front/e/c/ecc1027a-8c07-44a0-bdde-fa2844cff694.jpg",
-  "Winota, Joiner of Forces": "front/5/d/5dd13a6c-23d3-44ce-a628-cb1c19d777c4.jpg"
+  "Winota, Joiner of Forces": "front/5/d/5dd13a6c-23d3-44ce-a628-cb1c19d777c4.jpg",
+  "Teysa, Orzhov Scion": "front/b/8/b8ca900d-767d-4461-aba3-107dd17d8326.jpg",
+  "Henzie \"Toolbox\" Torre": "front/e/e/ee228dcc-3170-4c24-80bc-28bcee07cb43.jpg",
+  "Acererak the Archlich": "front/d/d/dd52d0bd-3abd-401c-9f56-ee911613da3b.jpg",
+  "Slicer, Hired Muscle": "front/9/d/9d9a9350-4734-4cc1-986d-467e6715199f.jpg",
+  "Teysa Karlov": "front/c/d/cd14f1ce-7fcd-485c-b7ca-01c5b45fdc01.jpg",
+  "Raffine, Scheming Seer": "front/7/1/716a44b4-f6b0-4f14-a270-6442aed3251f.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -5025,6 +5031,48 @@
    "nombre": "Vivi Ornitier",
    "bracket": "B2",
    "colores": "UR",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Teysa, Orzhov Scion",
+   "bracket": "B2",
+   "colores": "WB",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Henzie \"Toolbox\" Torre",
+   "bracket": "B2",
+   "colores": "BRG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Acererak the Archlich",
+   "bracket": "B2",
+   "colores": "B",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Slicer, Hired Muscle",
+   "bracket": "B2",
+   "colores": "R",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Teysa Karlov",
+   "bracket": "B2",
+   "colores": "WB",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Raffine, Scheming Seer",
+   "bracket": "B2",
+   "colores": "WUB",
    "estrategia": null,
    "carta": null
   }
@@ -5683,7 +5731,7 @@
   {
    "torneo": "2026-11-29-INTILINCE-B2",
    "jugador": "Nicolás Otálora Moreyra",
-   "comandante": "Desconocido",
+   "comandante": "Teysa, Orzhov Scion",
    "estrategia": null,
    "puesto": 1,
    "puntos": 13,
@@ -5696,7 +5744,7 @@
   {
    "torneo": "2026-11-29-INTILINCE-B2",
    "jugador": "José Zavala",
-   "comandante": "Desconocido",
+   "comandante": "Henzie \"Toolbox\" Torre",
    "estrategia": null,
    "puesto": 2,
    "puntos": 10,
@@ -5709,7 +5757,7 @@
   {
    "torneo": "2026-11-29-INTILINCE-B2",
    "jugador": "Rickard Ponce",
-   "comandante": "Desconocido",
+   "comandante": "Evelyn, the Covetous",
    "estrategia": null,
    "puesto": 3,
    "puntos": 8,
@@ -5722,7 +5770,7 @@
   {
    "torneo": "2026-11-29-INTILINCE-B2",
    "jugador": "Vash",
-   "comandante": "Desconocido",
+   "comandante": "Abomination of Llanowar",
    "estrategia": null,
    "puesto": 4,
    "puntos": 8,
@@ -5735,7 +5783,7 @@
   {
    "torneo": "2026-11-29-INTILINCE-B2",
    "jugador": "Christopher Zurita",
-   "comandante": "Desconocido",
+   "comandante": "Acererak the Archlich",
    "estrategia": null,
    "puesto": 5,
    "puntos": 7,
@@ -5748,7 +5796,7 @@
   {
    "torneo": "2026-11-29-INTILINCE-B2",
    "jugador": "Jorge Enrique Ayala Centurión",
-   "comandante": "Desconocido",
+   "comandante": "Slicer, Hired Muscle",
    "estrategia": null,
    "puesto": 6,
    "puntos": 6,
@@ -5761,7 +5809,7 @@
   {
    "torneo": "2026-11-29-INTILINCE-B2",
    "jugador": "Luis Acevedo",
-   "comandante": "Desconocido",
+   "comandante": "Nissa, Leyline Tamer",
    "estrategia": null,
    "puesto": 7,
    "puntos": 6,
@@ -5774,7 +5822,7 @@
   {
    "torneo": "2026-11-29-INTILINCE-B2",
    "jugador": "Royalito McRoyal",
-   "comandante": "Desconocido",
+   "comandante": "Sergeant John Benton",
    "estrategia": null,
    "puesto": 8,
    "puntos": 3,
@@ -5787,7 +5835,7 @@
   {
    "torneo": "2026-11-29-INTILINCE-B2",
    "jugador": "Enzo Pizzino",
-   "comandante": "Desconocido",
+   "comandante": "Bello, Bard of the Brambles",
    "estrategia": null,
    "puesto": 9,
    "puntos": 3,
@@ -5800,7 +5848,7 @@
   {
    "torneo": "2026-11-29-INTILINCE-B2",
    "jugador": "Stefano Conroy",
-   "comandante": "Desconocido",
+   "comandante": "Valgavoth, Harrower of Souls",
    "estrategia": null,
    "puesto": 10,
    "puntos": 3,
@@ -5813,7 +5861,7 @@
   {
    "torneo": "2026-11-29-INTILINCE-B2",
    "jugador": "Pedro Andrade",
-   "comandante": "Desconocido",
+   "comandante": "Ms. Bumbleflower",
    "estrategia": null,
    "puesto": 11,
    "puntos": 3,
@@ -5826,7 +5874,7 @@
   {
    "torneo": "2026-11-29-INTILINCE-B2",
    "jugador": "Geth Castell",
-   "comandante": "Desconocido",
+   "comandante": "Teysa Karlov",
    "estrategia": null,
    "puesto": 12,
    "puntos": 3,
@@ -5839,7 +5887,7 @@
   {
    "torneo": "2026-11-29-INTILINCE-B2",
    "jugador": "Felipe Bernales",
-   "comandante": "Desconocido",
+   "comandante": "Helga, Skittish Seer",
    "estrategia": null,
    "puesto": 13,
    "puntos": 3,
@@ -5865,7 +5913,7 @@
   {
    "torneo": "2026-11-29-INTILINCE-B2",
    "jugador": "Cafelo",
-   "comandante": "Desconocido",
+   "comandante": "Raffine, Scheming Seer",
    "estrategia": null,
    "puesto": 15,
    "puntos": 2,
