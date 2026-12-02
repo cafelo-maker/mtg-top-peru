@@ -4667,7 +4667,8 @@
   "Ashling, the Limitless": "front/5/9/5924c01f-2815-4e37-b700-3ba6cc81e0e4.jpg",
   "Rick, Steadfast Leader": "front/b/7/b7848325-c46e-4e63-90d0-c9524380eb63.jpg",
   "Galadriel, Light of Valinor": "front/f/4/f485596f-3a23-4714-ad7e-4c493ab1b530.jpg",
-  "Krenko, Mob Boss": "front/8/2/824b2d73-2151-4e5e-9f05-8f63e2bdcaa9.jpg"
+  "Krenko, Mob Boss": "front/8/2/824b2d73-2151-4e5e-9f05-8f63e2bdcaa9.jpg",
+  "Bria, Riptide Rogue": "front/3/9/390c96b3-68da-4a42-89ab-d9ccc79ce0dd.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -5123,6 +5124,13 @@
    "nombre": "Krenko, Mob Boss",
    "bracket": "B2",
    "colores": "R",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Bria, Riptide Rogue",
+   "bracket": "B2",
+   "colores": "UR",
    "estrategia": null,
    "carta": null
   }
@@ -6054,7 +6062,7 @@
   {
    "torneo": "2026-12-01-INTILINCE-B2",
    "jugador": "Sergio Morales",
-   "comandante": "Desconocido",
+   "comandante": "Bria, Riptide Rogue",
    "estrategia": null,
    "puesto": 6,
    "puntos": 4,
