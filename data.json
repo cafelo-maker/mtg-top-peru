@@ -4664,7 +4664,10 @@
   "Teysa Karlov": "front/c/d/cd14f1ce-7fcd-485c-b7ca-01c5b45fdc01.jpg",
   "Raffine, Scheming Seer": "front/7/1/716a44b4-f6b0-4f14-a270-6442aed3251f.jpg",
   "Temmet, Naktamun's Will": "front/c/0/c0629894-0b72-4abe-9771-03becfdb241c.jpg",
-  "Ashling, the Limitless": "front/5/9/5924c01f-2815-4e37-b700-3ba6cc81e0e4.jpg"
+  "Ashling, the Limitless": "front/5/9/5924c01f-2815-4e37-b700-3ba6cc81e0e4.jpg",
+  "Rick, Steadfast Leader": "front/b/7/b7848325-c46e-4e63-90d0-c9524380eb63.jpg",
+  "Galadriel, Light of Valinor": "front/f/4/f485596f-3a23-4714-ad7e-4c493ab1b530.jpg",
+  "Krenko, Mob Boss": "front/8/2/824b2d73-2151-4e5e-9f05-8f63e2bdcaa9.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -4677,7 +4680,7 @@
   "tymna-the-weaver",
   "winota-joiner-of-forces"
  ],
- "generado": "2026-11-30",
+ "generado": "2026-12-02",
  "torneos": [
   {
    "id": "2026-11-22-INTILINCE-B5",
@@ -4716,6 +4719,16 @@
    "tienda": "IntiTech Lince",
    "ciudad": "Lima",
    "jugadores": 16,
+   "tipo": "Commander B2",
+   "link": null
+  },
+  {
+   "id": "2026-12-01-INTILINCE-B2",
+   "fecha": "2026-12-01",
+   "bracket": "B2",
+   "tienda": "IntiTech Lince",
+   "ciudad": "Lima",
+   "jugadores": 8,
    "tipo": "Commander B2",
    "link": null
   }
@@ -5089,6 +5102,27 @@
    "nombre": "Ashling, the Limitless",
    "bracket": "B2",
    "colores": "WUBRG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Rick, Steadfast Leader",
+   "bracket": "B2",
+   "colores": "W",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Galadriel, Light of Valinor",
+   "bracket": "B2",
+   "colores": "WUG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Krenko, Mob Boss",
+   "bracket": "B2",
+   "colores": "R",
    "estrategia": null,
    "carta": null
   }
@@ -5951,6 +5985,110 @@
    "dr": null,
    "lista": null,
    "vpo": null
+  },
+  {
+   "torneo": "2026-12-01-INTILINCE-B2",
+   "jugador": "Pedro Andrade",
+   "comandante": "Ms. Bumbleflower",
+   "estrategia": null,
+   "puesto": 1,
+   "puntos": 7,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 34.67
+  },
+  {
+   "torneo": "2026-12-01-INTILINCE-B2",
+   "jugador": "Necro",
+   "comandante": "Rick, Steadfast Leader",
+   "estrategia": null,
+   "puesto": 2,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 35.83
+  },
+  {
+   "torneo": "2026-12-01-INTILINCE-B2",
+   "jugador": "Royalito McRoyal",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 3,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 40.83
+  },
+  {
+   "torneo": "2026-12-01-INTILINCE-B2",
+   "jugador": "Luis Acevedo (Sapito)",
+   "comandante": "Galadriel, Light of Valinor",
+   "estrategia": null,
+   "puesto": 4,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 37.33
+  },
+  {
+   "torneo": "2026-12-01-INTILINCE-B2",
+   "jugador": "Enzo Pizzino",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 5,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 35.83
+  },
+  {
+   "torneo": "2026-12-01-INTILINCE-B2",
+   "jugador": "Sergio Morales",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 6,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 39
+  },
+  {
+   "torneo": "2026-12-01-INTILINCE-B2",
+   "jugador": "Toñito",
+   "comandante": "Krenko, Mob Boss",
+   "estrategia": null,
+   "puesto": 7,
+   "puntos": 2,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 40.83
+  },
+  {
+   "torneo": "2026-12-01-INTILINCE-B2",
+   "jugador": "Felipe Bernales",
+   "comandante": "Helga, Skittish Seer",
+   "estrategia": null,
+   "puesto": 8,
+   "puntos": 1,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 42.33
   }
  ]
 }
