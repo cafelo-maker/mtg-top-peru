@@ -4668,7 +4668,8 @@
   "Rick, Steadfast Leader": "front/b/7/b7848325-c46e-4e63-90d0-c9524380eb63.jpg",
   "Galadriel, Light of Valinor": "front/f/4/f485596f-3a23-4714-ad7e-4c493ab1b530.jpg",
   "Krenko, Mob Boss": "front/8/2/824b2d73-2151-4e5e-9f05-8f63e2bdcaa9.jpg",
-  "Bria, Riptide Rogue": "front/3/9/390c96b3-68da-4a42-89ab-d9ccc79ce0dd.jpg"
+  "Bria, Riptide Rogue": "front/3/9/390c96b3-68da-4a42-89ab-d9ccc79ce0dd.jpg",
+  "Kotis, the Fangkeeper": "front/d/3/d3736f17-f80b-4b2c-b919-2c963bc14682.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -4730,6 +4731,16 @@
    "tienda": "IntiTech Lince",
    "ciudad": "Lima",
    "jugadores": 8,
+   "tipo": "Commander B2",
+   "link": null
+  },
+  {
+   "id": "2026-12-01-INTIMIRAFLORES-B2",
+   "fecha": "2026-12-01",
+   "bracket": "B2",
+   "tienda": "IntiTech Miraflores",
+   "ciudad": "Lima",
+   "jugadores": 16,
    "tipo": "Commander B2",
    "link": null
   }
@@ -5131,6 +5142,13 @@
    "nombre": "Bria, Riptide Rogue",
    "bracket": "B2",
    "colores": "UR",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Kotis, the Fangkeeper",
+   "bracket": "B2",
+   "colores": "UBG",
    "estrategia": null,
    "carta": null
   }
@@ -5762,7 +5780,7 @@
   },
   {
    "torneo": "2026-11-24-INTIMIRAFLORES-B2",
-   "jugador": "Ren Jacobini",
+   "jugador": "Renzo Jacobini",
    "comandante": "Squall, SeeD Mercenary",
    "estrategia": null,
    "puesto": 31,
@@ -6097,6 +6115,214 @@
    "dr": null,
    "lista": null,
    "vpo": 42.33
+  },
+  {
+   "torneo": "2026-12-01-INTIMIRAFLORES-B2",
+   "jugador": "Alvaro García",
+   "comandante": "Kotis, the Fangkeeper",
+   "estrategia": null,
+   "puesto": 1,
+   "puntos": 11,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-01-INTIMIRAFLORES-B2",
+   "jugador": "Jair Santos",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 2,
+   "puntos": 11,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-01-INTIMIRAFLORES-B2",
+   "jugador": "Christian King",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 3,
+   "puntos": 9,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-01-INTIMIRAFLORES-B2",
+   "jugador": "Renzo Jacobini",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 4,
+   "puntos": 9,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-01-INTIMIRAFLORES-B2",
+   "jugador": "Robert Wagner",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 5,
+   "puntos": 9,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-01-INTIMIRAFLORES-B2",
+   "jugador": "Raymi Jose Alosilla Cuba",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 6,
+   "puntos": 8,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-01-INTIMIRAFLORES-B2",
+   "jugador": "Enrique Coello",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 7,
+   "puntos": 7,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-01-INTIMIRAFLORES-B2",
+   "jugador": "Jorge Segales Gamarra",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 8,
+   "puntos": 7,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-01-INTIMIRAFLORES-B2",
+   "jugador": "Seba Murphy",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 9,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-01-INTIMIRAFLORES-B2",
+   "jugador": "Nestor Garcia",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 10,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-01-INTIMIRAFLORES-B2",
+   "jugador": "Plátano Plátano",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 11,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-01-INTIMIRAFLORES-B2",
+   "jugador": "Pablo Barzola",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 12,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-01-INTIMIRAFLORES-B2",
+   "jugador": "Juan Navarro",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 13,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-01-INTIMIRAFLORES-B2",
+   "jugador": "Gustavo Martinez",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 14,
+   "puntos": 3,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-01-INTIMIRAFLORES-B2",
+   "jugador": "Carlos Cornejo",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 15,
+   "puntos": 2,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-01-INTIMIRAFLORES-B2",
+   "jugador": "Sebastián Santos",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 16,
+   "puntos": 2,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
   }
  ]
 }
