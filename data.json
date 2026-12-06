@@ -4682,7 +4682,7 @@
   "tymna-the-weaver",
   "winota-joiner-of-forces"
  ],
- "generado": "2026-12-02",
+ "generado": "2026-12-06",
  "torneos": [
   {
    "id": "2026-11-22-INTILINCE-B5",
@@ -4741,6 +4741,16 @@
    "tienda": "IntiTech Miraflores",
    "ciudad": "Lima",
    "jugadores": 16,
+   "tipo": "Commander B2",
+   "link": null
+  },
+  {
+   "id": "2026-12-06-INTILINCE-B2",
+   "fecha": "2026-12-06",
+   "bracket": "B2",
+   "tienda": "IntiTech Lince",
+   "ciudad": "Lima",
+   "jugadores": 8,
    "tipo": "Commander B2",
    "link": null
   }
@@ -6323,6 +6333,110 @@
    "dr": null,
    "lista": null,
    "vpo": null
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B2",
+   "jugador": "Cafelo",
+   "comandante": "Raffine, Scheming Seer",
+   "estrategia": null,
+   "puesto": 1,
+   "puntos": 9,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 31.67
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B2",
+   "jugador": "Enzo Pizzino",
+   "comandante": "Bello, Bard of the Brambles",
+   "estrategia": null,
+   "puesto": 2,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 33.61
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B2",
+   "jugador": "Royalito McRoyal",
+   "comandante": "Sergeant John Benton",
+   "estrategia": null,
+   "puesto": 3,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 38.61
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B2",
+   "jugador": "Rickard Ponce",
+   "comandante": "Evelyn, the Covetous",
+   "estrategia": null,
+   "puesto": 4,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 38.61
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B2",
+   "jugador": "Felipe Bernales",
+   "comandante": "Helga, Skittish Seer",
+   "estrategia": null,
+   "puesto": 5,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 33.61
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B2",
+   "jugador": "Geth Castell",
+   "comandante": "Teysa Karlov",
+   "estrategia": null,
+   "puesto": 6,
+   "puntos": 2,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 38.61
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B2",
+   "jugador": "Pedro Andrade",
+   "comandante": "Ms. Bumbleflower",
+   "estrategia": null,
+   "puesto": 7,
+   "puntos": 2,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 38.61
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B2",
+   "jugador": "Gunter Burghardt",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 8,
+   "puntos": 2,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 31.67
   }
  ]
 }
