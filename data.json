@@ -4669,7 +4669,8 @@
   "Galadriel, Light of Valinor": "front/f/4/f485596f-3a23-4714-ad7e-4c493ab1b530.jpg",
   "Krenko, Mob Boss": "front/8/2/824b2d73-2151-4e5e-9f05-8f63e2bdcaa9.jpg",
   "Bria, Riptide Rogue": "front/3/9/390c96b3-68da-4a42-89ab-d9ccc79ce0dd.jpg",
-  "Kotis, the Fangkeeper": "front/d/3/d3736f17-f80b-4b2c-b919-2c963bc14682.jpg"
+  "Kotis, the Fangkeeper": "front/d/3/d3736f17-f80b-4b2c-b919-2c963bc14682.jpg",
+  "Sephiroth, Fabled SOLDIER": "front/8/5/85eaf5e7-77dc-4842-a70c-ce4ac7f724df.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -5159,6 +5160,13 @@
    "nombre": "Kotis, the Fangkeeper",
    "bracket": "B2",
    "colores": "UBG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Sephiroth, Fabled SOLDIER",
+   "bracket": "B2",
+   "colores": "B",
    "estrategia": null,
    "carta": null
   }
@@ -6428,7 +6436,7 @@
   {
    "torneo": "2026-12-06-INTILINCE-B2",
    "jugador": "Gunter Burghardt",
-   "comandante": "Desconocido",
+   "comandante": "Sephiroth, Fabled SOLDIER",
    "estrategia": null,
    "puesto": 8,
    "puntos": 2,
