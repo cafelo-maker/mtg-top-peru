@@ -4670,7 +4670,11 @@
   "Krenko, Mob Boss": "front/8/2/824b2d73-2151-4e5e-9f05-8f63e2bdcaa9.jpg",
   "Bria, Riptide Rogue": "front/3/9/390c96b3-68da-4a42-89ab-d9ccc79ce0dd.jpg",
   "Kotis, the Fangkeeper": "front/d/3/d3736f17-f80b-4b2c-b919-2c963bc14682.jpg",
-  "Sephiroth, Fabled SOLDIER": "front/8/5/85eaf5e7-77dc-4842-a70c-ce4ac7f724df.jpg"
+  "Sephiroth, Fabled SOLDIER": "front/8/5/85eaf5e7-77dc-4842-a70c-ce4ac7f724df.jpg",
+  "Rograkh, Son of Rohgahh": "front/a/4/a4fab67f-00c2-4125-9262-d21a29411797.jpg",
+  "Tivit, Seller of Secrets": "front/9/2/9235977e-a999-4ed0-83a3-742be87b13bb.jpg",
+  "Vraska, Soul of Stone": "front/f/3/f3869752-eade-4e7a-8dd1-68cafb9e10be.jpg",
+  "Silas Renn, Seeker Adept": "front/4/e/4e3fe912-1374-47c7-b73f-89ef55c479c1.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -4683,7 +4687,7 @@
   "tymna-the-weaver",
   "winota-joiner-of-forces"
  ],
- "generado": "2026-12-06",
+ "generado": "2026-12-07",
  "torneos": [
   {
    "id": "2026-11-22-INTILINCE-B5",
@@ -4753,6 +4757,16 @@
    "ciudad": "Lima",
    "jugadores": 8,
    "tipo": "Commander B2",
+   "link": null
+  },
+  {
+   "id": "2026-12-06-INTILINCE-B5",
+   "fecha": "2026-12-06",
+   "bracket": "B5",
+   "tienda": "IntiTech Lince",
+   "ciudad": "Lima",
+   "jugadores": 15,
+   "tipo": "cEDH",
    "link": null
   }
  ],
@@ -5167,6 +5181,41 @@
    "nombre": "Sephiroth, Fabled SOLDIER",
    "bracket": "B2",
    "colores": "B",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Helga, Skittish Seer",
+   "bracket": "B5",
+   "colores": "WUG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Kraum, Ludevic's Opus + Tymna the Weaver",
+   "bracket": "B5",
+   "colores": "WUBR",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Vraska, Soul of Stone",
+   "bracket": "B5",
+   "colores": "WUR",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Tivit, Seller of Secrets",
+   "bracket": "B5",
+   "colores": "WUB",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Rograkh, Son of Rohgahh + Thrasios, Triton Hero",
+   "bracket": "B5",
+   "colores": "URG",
    "estrategia": null,
    "carta": null
   }
@@ -6445,6 +6494,201 @@
    "dr": null,
    "lista": null,
    "vpo": 31.67
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B5",
+   "jugador": "Alvaro García",
+   "comandante": "Helga, Skittish Seer",
+   "estrategia": null,
+   "puesto": 1,
+   "puntos": 13,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 30.61
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B5",
+   "jugador": "Antonio",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 2,
+   "puntos": 9,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 33.57
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B5",
+   "jugador": "Cafelo",
+   "comandante": "Sythis, Harvest's Hand",
+   "estrategia": null,
+   "puesto": 3,
+   "puntos": 8,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 28.25
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B5",
+   "jugador": "Tony",
+   "comandante": "Kraum, Ludevic's Opus + Tymna the Weaver",
+   "estrategia": null,
+   "puesto": 4,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 34.22
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B5",
+   "jugador": "José Zavala",
+   "comandante": "Vraska, Soul of Stone",
+   "estrategia": null,
+   "puesto": 5,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 37.92
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B5",
+   "jugador": "Dayana",
+   "comandante": "Tivit, Seller of Secrets",
+   "estrategia": null,
+   "puesto": 6,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 30.31
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B5",
+   "jugador": "Stefano",
+   "comandante": "Ob Nixilis, Captive Kingpin",
+   "estrategia": null,
+   "puesto": 7,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 37.19
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B5",
+   "jugador": "Necro",
+   "comandante": "Thrasios, Triton Hero + Tymna the Weaver",
+   "estrategia": null,
+   "puesto": 8,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 34.06
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B5",
+   "jugador": "Uber",
+   "comandante": "Etali, Primal Conqueror",
+   "estrategia": null,
+   "puesto": 9,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 25.56
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B5",
+   "jugador": "Julio",
+   "comandante": "Sisay, Weatherlight Captain",
+   "estrategia": null,
+   "puesto": 10,
+   "puntos": 2,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 30.5
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B5",
+   "jugador": "Jairo",
+   "comandante": "Winota, Joiner of Forces",
+   "estrategia": null,
+   "puesto": 11,
+   "puntos": 2,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 28.33
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B5",
+   "jugador": "Piero",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 12,
+   "puntos": 1,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 28.89
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B5",
+   "jugador": "James Martinez",
+   "comandante": "Sisay, Weatherlight Captain",
+   "estrategia": null,
+   "puesto": 13,
+   "puntos": 1,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 27.97
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B5",
+   "jugador": "Tienda",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 14,
+   "puntos": 0,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 31.88
+  },
+  {
+   "torneo": "2026-12-06-INTILINCE-B5",
+   "jugador": "Eduardo Barr",
+   "comandante": "Rograkh, Son of Rohgahh + Thrasios, Triton Hero",
+   "estrategia": null,
+   "puesto": 15,
+   "puntos": 0,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 31.56
   }
  ]
 }
