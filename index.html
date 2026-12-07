@@ -594,7 +594,7 @@ function stats(code, p){
   });
   const order = {S:0,A:1,B:2,C:3,obs:4};
   rows.sort((a,b)=> order[a.tier]-order[b.tier] || b.prAdj-a.prAdj || b.convAdj-a.convAdj || b.wins-a.wins);
-  const torneos = DB.torneos.filter(t => t.bracket===code && (t.fecha||"") >= since).sort((a,b)=>(b.fecha||"").localeCompare(a.fecha||""));
+  const torneos = DB.torneos.filter(t => t.bracket===code && (t.fecha||"") >= since).reverse().sort((a,b)=>(b.fecha||"").localeCompare(a.fecha||""));
   return { rows, torneos, entries: rs.length, unknown: rs.length-known.length };
 }
 
@@ -651,8 +651,8 @@ const views = {
   inicio(){
     const nT = DB.torneos.length, nR = DB.resultados.length;
     const nC = new Set(DB.resultados.filter(r=>r.comandante!=="Desconocido").map(r=>r.bracket+r.comandante)).size;
-    const sorted = [...DB.torneos].sort((a,b)=>(b.fecha||"").localeCompare(a.fecha||""));
-    const last = sorted.slice(0,10), lt = sorted[0];
+    const sorted = [...DB.torneos].reverse().sort((a,b)=>(b.fecha||"").localeCompare(a.fecha||""));
+    const last = sorted.slice(0,10), lt = DB.torneos[DB.torneos.length-1]; // "Último torneo" = el último que se subió
     const active = Object.entries(BR).filter(([k,b]) => DB.torneos.some(t=>t.bracket===b.code));
     const pool = [...new Set(DB.resultados.flatMap(r=>artParts(r.comandante)))].filter(p=>HD||localSrc(p));
     const mos = pool.length ? Array.from({length:60},(_,i)=>pool[i%pool.length]) : [];
@@ -745,7 +745,7 @@ const views = {
 </section>`;
   },
   torneos(){
-    const ts = [...DB.torneos].sort((a,b)=>(b.fecha||"").localeCompare(a.fecha||""));
+    const ts = [...DB.torneos].reverse().sort((a,b)=>(b.fecha||"").localeCompare(a.fecha||""));
     return `<section class="pagehead"><div class="kicker">Todos los formatos</div><h1>Torneos</h1><p class="sub">${ts.length} ${ts.length===1?"torneo registrado":"torneos registrados"}, del más reciente al más antiguo.</p></section>
       <section>${tourCards(ts)}</section>`;
   }
