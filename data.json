@@ -5218,6 +5218,13 @@
    "colores": "URG",
    "estrategia": null,
    "carta": null
+  },
+  {
+   "nombre": "Rograkh, Son of Rohgahh + Silas Renn, Seeker Adept",
+   "bracket": "B5",
+   "colores": "UBR",
+   "estrategia": null,
+   "carta": null
   }
  ],
  "resultados": [
@@ -6536,7 +6543,7 @@
   },
   {
    "torneo": "2026-12-06-INTILINCE-B5",
-   "jugador": "Tony",
+   "jugador": "Tony Perry",
    "comandante": "Kraum, Ludevic's Opus + Tymna the Weaver",
    "estrategia": null,
    "puesto": 4,
@@ -6562,7 +6569,7 @@
   },
   {
    "torneo": "2026-12-06-INTILINCE-B5",
-   "jugador": "Dayana",
+   "jugador": "Dayana Zegarra",
    "comandante": "Tivit, Seller of Secrets",
    "estrategia": null,
    "puesto": 6,
@@ -6640,7 +6647,7 @@
   },
   {
    "torneo": "2026-12-06-INTILINCE-B5",
-   "jugador": "Piero",
+   "jugador": "Piero Albino",
    "comandante": "Desconocido",
    "estrategia": null,
    "puesto": 12,
@@ -6666,8 +6673,8 @@
   },
   {
    "torneo": "2026-12-06-INTILINCE-B5",
-   "jugador": "Tienda",
-   "comandante": "Desconocido",
+   "jugador": "David",
+   "comandante": "Rograkh, Son of Rohgahh + Silas Renn, Seeker Adept",
    "estrategia": null,
    "puesto": 14,
    "puntos": 0,
@@ -6679,7 +6686,7 @@
   },
   {
    "torneo": "2026-12-06-INTILINCE-B5",
-   "jugador": "Eduardo Barr",
+   "jugador": "Eduardo Barrenechea",
    "comandante": "Rograkh, Son of Rohgahh + Thrasios, Triton Hero",
    "estrategia": null,
    "puesto": 15,
