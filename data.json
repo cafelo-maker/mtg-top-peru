@@ -4674,7 +4674,11 @@
   "Rograkh, Son of Rohgahh": "front/a/4/a4fab67f-00c2-4125-9262-d21a29411797.jpg",
   "Tivit, Seller of Secrets": "front/9/2/9235977e-a999-4ed0-83a3-742be87b13bb.jpg",
   "Vraska, Soul of Stone": "front/f/3/f3869752-eade-4e7a-8dd1-68cafb9e10be.jpg",
-  "Silas Renn, Seeker Adept": "front/4/e/4e3fe912-1374-47c7-b73f-89ef55c479c1.jpg"
+  "Silas Renn, Seeker Adept": "front/4/e/4e3fe912-1374-47c7-b73f-89ef55c479c1.jpg",
+  "Indoraptor, the Perfect Hybrid": "front/3/8/3826e2af-c134-4dc1-98b5-574b1bda9a98.jpg",
+  "Eriette of the Charmed Apple": "front/b/a/baf256c5-1b4c-4fbe-94e4-1538d2577f8f.jpg",
+  "Tasigur, the Golden Fang": "front/1/7/175ad810-3cdd-43c7-99a9-8a2e8ad6dbae.jpg",
+  "Urza, Chief Artificer": "front/e/a/ea409050-4296-4b76-a6cd-2896ce1b88e4.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -4687,7 +4691,7 @@
   "tymna-the-weaver",
   "winota-joiner-of-forces"
  ],
- "generado": "2026-12-07",
+ "generado": "2026-12-09",
  "torneos": [
   {
    "id": "2026-11-22-INTILINCE-B5",
@@ -4767,6 +4771,16 @@
    "ciudad": "Lima",
    "jugadores": 15,
    "tipo": "cEDH",
+   "link": null
+  },
+  {
+   "id": "2026-12-08-INTILINCE-B2",
+   "fecha": "2026-12-08",
+   "bracket": "B2",
+   "tienda": "IntiTech Lince",
+   "ciudad": "Lima",
+   "jugadores": 13,
+   "tipo": "Commander B2",
    "link": null
   }
  ],
@@ -5223,6 +5237,27 @@
    "nombre": "Rograkh, Son of Rohgahh + Silas Renn, Seeker Adept",
    "bracket": "B5",
    "colores": "UBR",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Indoraptor, the Perfect Hybrid",
+   "bracket": "B2",
+   "colores": "BRG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Eriette of the Charmed Apple",
+   "bracket": "B2",
+   "colores": "WB",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Tasigur, the Golden Fang",
+   "bracket": "B2",
+   "colores": "UBG",
    "estrategia": null,
    "carta": null
   }
@@ -6696,6 +6731,175 @@
    "dr": null,
    "lista": null,
    "vpo": 31.56
+  },
+  {
+   "torneo": "2026-12-08-INTILINCE-B2",
+   "jugador": "Cafelo",
+   "comandante": "Raffine, Scheming Seer",
+   "estrategia": null,
+   "puesto": 1,
+   "puntos": 12,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 45.83
+  },
+  {
+   "torneo": "2026-12-08-INTILINCE-B2",
+   "jugador": "Enzo Pizzino",
+   "comandante": "Bello, Bard of the Brambles",
+   "estrategia": null,
+   "puesto": 2,
+   "puntos": 8,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 40.83
+  },
+  {
+   "torneo": "2026-12-08-INTILINCE-B2",
+   "jugador": "Plátano Plátano",
+   "comandante": "Indoraptor, the Perfect Hybrid",
+   "estrategia": null,
+   "puesto": 3,
+   "puntos": 7,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 46.43
+  },
+  {
+   "torneo": "2026-12-08-INTILINCE-B2",
+   "jugador": "Pedro Andrade",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 4,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 45
+  },
+  {
+   "torneo": "2026-12-08-INTILINCE-B2",
+   "jugador": "Felipe Bernales",
+   "comandante": "Helga, Skittish Seer",
+   "estrategia": null,
+   "puesto": 5,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 43.81
+  },
+  {
+   "torneo": "2026-12-08-INTILINCE-B2",
+   "jugador": "Geth Castell",
+   "comandante": "Eriette of the Charmed Apple",
+   "estrategia": null,
+   "puesto": 6,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 50.56
+  },
+  {
+   "torneo": "2026-12-08-INTILINCE-B2",
+   "jugador": "Nicolás Otálora Moreyra",
+   "comandante": "Teysa, Orzhov Scion",
+   "estrategia": null,
+   "puesto": 7,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 37.29
+  },
+  {
+   "torneo": "2026-12-08-INTILINCE-B2",
+   "jugador": "Jorge Okamura",
+   "comandante": "Valgavoth, Harrower of Souls",
+   "estrategia": null,
+   "puesto": 8,
+   "puntos": 3,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 46.19
+  },
+  {
+   "torneo": "2026-12-08-INTILINCE-B2",
+   "jugador": "Luis Acevedo (Sapito)",
+   "comandante": "Galadriel, Light of Valinor",
+   "estrategia": null,
+   "puesto": 9,
+   "puntos": 3,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 31.19
+  },
+  {
+   "torneo": "2026-12-08-INTILINCE-B2",
+   "jugador": "Rickard Ponce",
+   "comandante": "Evelyn, the Covetous",
+   "estrategia": null,
+   "puesto": 10,
+   "puntos": 2,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 36.67
+  },
+  {
+   "torneo": "2026-12-08-INTILINCE-B2",
+   "jugador": "Martin Leiva",
+   "comandante": "Tasigur, the Golden Fang",
+   "estrategia": null,
+   "puesto": 11,
+   "puntos": 2,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 33.06
+  },
+  {
+   "torneo": "2026-12-08-INTILINCE-B2",
+   "jugador": "M Cueva",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 12,
+   "puntos": 0,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 34.17
+  },
+  {
+   "torneo": "2026-12-08-INTILINCE-B2",
+   "jugador": "Royalito McRoyal",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 13,
+   "puntos": 0,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 0
   }
  ]
 }
