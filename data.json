@@ -4678,7 +4678,8 @@
   "Indoraptor, the Perfect Hybrid": "front/3/8/3826e2af-c134-4dc1-98b5-574b1bda9a98.jpg",
   "Eriette of the Charmed Apple": "front/b/a/baf256c5-1b4c-4fbe-94e4-1538d2577f8f.jpg",
   "Tasigur, the Golden Fang": "front/1/7/175ad810-3cdd-43c7-99a9-8a2e8ad6dbae.jpg",
-  "Urza, Chief Artificer": "front/e/a/ea409050-4296-4b76-a6cd-2896ce1b88e4.jpg"
+  "Urza, Chief Artificer": "front/e/a/ea409050-4296-4b76-a6cd-2896ce1b88e4.jpg",
+  "Ghoulcaller Gisa": "front/4/4/44d7906e-8a89-4644-acb5-46fbe97ab39f.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -5258,6 +5259,20 @@
    "nombre": "Tasigur, the Golden Fang",
    "bracket": "B2",
    "colores": "UBG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Ghoulcaller Gisa",
+   "bracket": "B2",
+   "colores": "B",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Urza, Chief Artificer",
+   "bracket": "B2",
+   "colores": "WUB",
    "estrategia": null,
    "carta": null
   }
@@ -6708,7 +6723,7 @@
   },
   {
    "torneo": "2026-12-06-INTILINCE-B5",
-   "jugador": "David",
+   "jugador": "David Cueva",
    "comandante": "Rograkh, Son of Rohgahh + Silas Renn, Seeker Adept",
    "estrategia": null,
    "puesto": 14,
@@ -6774,7 +6789,7 @@
   {
    "torneo": "2026-12-08-INTILINCE-B2",
    "jugador": "Pedro Andrade",
-   "comandante": "Desconocido",
+   "comandante": "Ghoulcaller Gisa",
    "estrategia": null,
    "puesto": 4,
    "puntos": 6,
@@ -6877,8 +6892,8 @@
   },
   {
    "torneo": "2026-12-08-INTILINCE-B2",
-   "jugador": "M Cueva",
-   "comandante": "Desconocido",
+   "jugador": "David Cueva",
+   "comandante": "Urza, Chief Artificer",
    "estrategia": null,
    "puesto": 12,
    "puntos": 0,
@@ -6891,7 +6906,7 @@
   {
    "torneo": "2026-12-08-INTILINCE-B2",
    "jugador": "Royalito McRoyal",
-   "comandante": "Desconocido",
+   "comandante": "Sergeant John Benton",
    "estrategia": null,
    "puesto": 13,
    "puntos": 0,
