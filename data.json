@@ -4780,7 +4780,7 @@
    "bracket": "B2",
    "tienda": "IntiTech Lince",
    "ciudad": "Lima",
-   "jugadores": 13,
+   "jugadores": 12,
    "tipo": "Commander B2",
    "link": null
   }
@@ -6902,19 +6902,6 @@
    "dr": null,
    "lista": null,
    "vpo": 34.17
-  },
-  {
-   "torneo": "2026-12-08-INTILINCE-B2",
-   "jugador": "Royalito McRoyal",
-   "comandante": "Sergeant John Benton",
-   "estrategia": null,
-   "puesto": 13,
-   "puntos": 0,
-   "v": null,
-   "e": null,
-   "dr": null,
-   "lista": null,
-   "vpo": 0
   }
  ]
 }
