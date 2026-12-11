@@ -4679,7 +4679,8 @@
   "Eriette of the Charmed Apple": "front/b/a/baf256c5-1b4c-4fbe-94e4-1538d2577f8f.jpg",
   "Tasigur, the Golden Fang": "front/1/7/175ad810-3cdd-43c7-99a9-8a2e8ad6dbae.jpg",
   "Urza, Chief Artificer": "front/e/a/ea409050-4296-4b76-a6cd-2896ce1b88e4.jpg",
-  "Ghoulcaller Gisa": "front/4/4/44d7906e-8a89-4644-acb5-46fbe97ab39f.jpg"
+  "Ghoulcaller Gisa": "front/4/4/44d7906e-8a89-4644-acb5-46fbe97ab39f.jpg",
+  "Felothar the Steadfast": "front/2/c/2c3549f6-25df-4ea7-84ad-922ccd4af6b2.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -4692,7 +4693,7 @@
   "tymna-the-weaver",
   "winota-joiner-of-forces"
  ],
- "generado": "2026-12-09",
+ "generado": "2026-12-11",
  "torneos": [
   {
    "id": "2026-11-22-INTILINCE-B5",
@@ -4777,6 +4778,16 @@
   {
    "id": "2026-12-08-INTILINCE-B2",
    "fecha": "2026-12-08",
+   "bracket": "B2",
+   "tienda": "IntiTech Lince",
+   "ciudad": "Lima",
+   "jugadores": 12,
+   "tipo": "Commander B2",
+   "link": null
+  },
+  {
+   "id": "2026-12-10-INTILINCE-B2",
+   "fecha": "2026-12-10",
    "bracket": "B2",
    "tienda": "IntiTech Lince",
    "ciudad": "Lima",
@@ -5273,6 +5284,13 @@
    "nombre": "Urza, Chief Artificer",
    "bracket": "B2",
    "colores": "WUB",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Felothar the Steadfast",
+   "bracket": "B2",
+   "colores": "WBG",
    "estrategia": null,
    "carta": null
   }
@@ -6902,6 +6920,162 @@
    "dr": null,
    "lista": null,
    "vpo": 34.17
+  },
+  {
+   "torneo": "2026-12-10-INTILINCE-B2",
+   "jugador": "Tefo",
+   "comandante": "Ashling, the Limitless",
+   "estrategia": null,
+   "puesto": 1,
+   "puntos": 12,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 33.33
+  },
+  {
+   "torneo": "2026-12-10-INTILINCE-B2",
+   "jugador": "Jorge Okamura",
+   "comandante": "Valgavoth, Harrower of Souls",
+   "estrategia": null,
+   "puesto": 2,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 39.76
+  },
+  {
+   "torneo": "2026-12-10-INTILINCE-B2",
+   "jugador": "Vash",
+   "comandante": "Abomination of Llanowar",
+   "estrategia": null,
+   "puesto": 3,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 28
+  },
+  {
+   "torneo": "2026-12-10-INTILINCE-B2",
+   "jugador": "Pedro Andrade",
+   "comandante": "Ghoulcaller Gisa",
+   "estrategia": null,
+   "puesto": 4,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 42.22
+  },
+  {
+   "torneo": "2026-12-10-INTILINCE-B2",
+   "jugador": "Julio Asmat",
+   "comandante": "Nissa, Leyline Tamer",
+   "estrategia": null,
+   "puesto": 5,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 40
+  },
+  {
+   "torneo": "2026-12-10-INTILINCE-B2",
+   "jugador": "Luis Acevedo (Sapito)",
+   "comandante": "Galadriel, Light of Valinor",
+   "estrategia": null,
+   "puesto": 6,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 39.38
+  },
+  {
+   "torneo": "2026-12-10-INTILINCE-B2",
+   "jugador": "Plátano Plátano",
+   "comandante": "Indoraptor, the Perfect Hybrid",
+   "estrategia": null,
+   "puesto": 7,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 37.86
+  },
+  {
+   "torneo": "2026-12-10-INTILINCE-B2",
+   "jugador": "Royalito McRoyal",
+   "comandante": "Sergeant John Benton",
+   "estrategia": null,
+   "puesto": 8,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 27.5
+  },
+  {
+   "torneo": "2026-12-10-INTILINCE-B2",
+   "jugador": "Brigham",
+   "comandante": "Felothar the Steadfast",
+   "estrategia": null,
+   "puesto": 9,
+   "puntos": 3,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 38.96
+  },
+  {
+   "torneo": "2026-12-10-INTILINCE-B2",
+   "jugador": "David Cueva",
+   "comandante": "Urza, Chief Artificer",
+   "estrategia": null,
+   "puesto": 10,
+   "puntos": 2,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 31.11
+  },
+  {
+   "torneo": "2026-12-10-INTILINCE-B2",
+   "jugador": "Geraldine",
+   "comandante": "Ellivere of the Wild Court",
+   "estrategia": null,
+   "puesto": 11,
+   "puntos": 1,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 32.62
+  },
+  {
+   "torneo": "2026-12-10-INTILINCE-B2",
+   "jugador": "Sergio Morales",
+   "comandante": "Bria, Riptide Rogue",
+   "estrategia": null,
+   "puesto": 12,
+   "puntos": 1,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 31.67
   }
  ]
 }
