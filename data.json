@@ -4680,7 +4680,9 @@
   "Tasigur, the Golden Fang": "front/1/7/175ad810-3cdd-43c7-99a9-8a2e8ad6dbae.jpg",
   "Urza, Chief Artificer": "front/e/a/ea409050-4296-4b76-a6cd-2896ce1b88e4.jpg",
   "Ghoulcaller Gisa": "front/4/4/44d7906e-8a89-4644-acb5-46fbe97ab39f.jpg",
-  "Felothar the Steadfast": "front/2/c/2c3549f6-25df-4ea7-84ad-922ccd4af6b2.jpg"
+  "Felothar the Steadfast": "front/2/c/2c3549f6-25df-4ea7-84ad-922ccd4af6b2.jpg",
+  "Yuriko, the Tiger's Shadow": "front/f/e/fe9be3e0-076c-4703-9750-2a6b0a178bc9.jpg",
+  "Terra, Magical Adept": "front/f/b/fbd447aa-588d-4c4d-925e-a7d3bdf6a65c.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -4693,7 +4695,7 @@
   "tymna-the-weaver",
   "winota-joiner-of-forces"
  ],
- "generado": "2026-12-11",
+ "generado": "2026-12-14",
  "torneos": [
   {
    "id": "2026-11-22-INTILINCE-B5",
@@ -4793,6 +4795,16 @@
    "ciudad": "Lima",
    "jugadores": 12,
    "tipo": "Commander B2",
+   "link": null
+  },
+  {
+   "id": "2026-12-13-INTILINCE-B5",
+   "fecha": "2026-12-13",
+   "bracket": "B5",
+   "tienda": "IntiTech Lince",
+   "ciudad": "Lima",
+   "jugadores": 11,
+   "tipo": "cEDH",
    "link": null
   }
  ],
@@ -5293,6 +5305,27 @@
    "colores": "WBG",
    "estrategia": null,
    "carta": null
+  },
+  {
+   "nombre": "Yuriko, the Tiger's Shadow",
+   "bracket": "B5",
+   "colores": "UB",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Terra, Magical Adept",
+   "bracket": "B5",
+   "colores": "WUBRG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Sen Triplets",
+   "bracket": "B5",
+   "colores": "WUB",
+   "estrategia": null,
+   "carta": null
   }
  ],
  "resultados": [
@@ -5363,7 +5396,7 @@
   },
   {
    "torneo": "2026-11-22-INTILINCE-B5",
-   "jugador": "Jairo",
+   "jugador": "Jairo Alvarez",
    "comandante": "Winota, Joiner of Forces",
    "estrategia": null,
    "puesto": 6,
@@ -6702,7 +6735,7 @@
   },
   {
    "torneo": "2026-12-06-INTILINCE-B5",
-   "jugador": "Jairo",
+   "jugador": "Jairo Alvarez",
    "comandante": "Winota, Joiner of Forces",
    "estrategia": null,
    "puesto": 11,
@@ -7076,6 +7109,149 @@
    "dr": null,
    "lista": null,
    "vpo": 31.67
+  },
+  {
+   "torneo": "2026-12-13-INTILINCE-B5",
+   "jugador": "Jorge H",
+   "comandante": "Yuriko, the Tiger's Shadow",
+   "estrategia": null,
+   "puesto": 1,
+   "puntos": 9,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 30.42
+  },
+  {
+   "torneo": "2026-12-13-INTILINCE-B5",
+   "jugador": "Antonio H",
+   "comandante": "Kinnan, Bonder Prodigy",
+   "estrategia": null,
+   "puesto": 2,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 35
+  },
+  {
+   "torneo": "2026-12-13-INTILINCE-B5",
+   "jugador": "Kevin",
+   "comandante": "Scientist Supreme of A.I.M.",
+   "estrategia": null,
+   "puesto": 3,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 32.92
+  },
+  {
+   "torneo": "2026-12-13-INTILINCE-B5",
+   "jugador": "Alvaro Cajo",
+   "comandante": "Terra, Magical Adept",
+   "estrategia": null,
+   "puesto": 4,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 38.61
+  },
+  {
+   "torneo": "2026-12-13-INTILINCE-B5",
+   "jugador": "Cafelo",
+   "comandante": "Sythis, Harvest's Hand",
+   "estrategia": null,
+   "puesto": 5,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 33.61
+  },
+  {
+   "torneo": "2026-12-13-INTILINCE-B5",
+   "jugador": "Stefano Conroy",
+   "comandante": "Ob Nixilis, Captive Kingpin",
+   "estrategia": null,
+   "puesto": 6,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 32.86
+  },
+  {
+   "torneo": "2026-12-13-INTILINCE-B5",
+   "jugador": "Necro",
+   "comandante": "Thrasios, Triton Hero + Tymna the Weaver",
+   "estrategia": null,
+   "puesto": 7,
+   "puntos": 2,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 35.95
+  },
+  {
+   "torneo": "2026-12-13-INTILINCE-B5",
+   "jugador": "Pedro Andrade",
+   "comandante": "Sen Triplets",
+   "estrategia": null,
+   "puesto": 8,
+   "puntos": 2,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 35.95
+  },
+  {
+   "torneo": "2026-12-13-INTILINCE-B5",
+   "jugador": "Uber",
+   "comandante": "Etali, Primal Conqueror",
+   "estrategia": null,
+   "puesto": 9,
+   "puntos": 1,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 25.83
+  },
+  {
+   "torneo": "2026-12-13-INTILINCE-B5",
+   "jugador": "Julio Asmat",
+   "comandante": "Thrasios, Triton Hero + Tymna the Weaver",
+   "estrategia": null,
+   "puesto": 10,
+   "puntos": 0,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 35.83
+  },
+  {
+   "torneo": "2026-12-13-INTILINCE-B5",
+   "jugador": "Jairo Alvarez",
+   "comandante": "Winota, Joiner of Forces",
+   "estrategia": null,
+   "puesto": 11,
+   "puntos": 0,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 31.9
   }
  ]
 }
