@@ -4682,7 +4682,10 @@
   "Ghoulcaller Gisa": "front/4/4/44d7906e-8a89-4644-acb5-46fbe97ab39f.jpg",
   "Felothar the Steadfast": "front/2/c/2c3549f6-25df-4ea7-84ad-922ccd4af6b2.jpg",
   "Yuriko, the Tiger's Shadow": "front/f/e/fe9be3e0-076c-4703-9750-2a6b0a178bc9.jpg",
-  "Terra, Magical Adept": "front/f/b/fbd447aa-588d-4c4d-925e-a7d3bdf6a65c.jpg"
+  "Terra, Magical Adept": "front/f/b/fbd447aa-588d-4c4d-925e-a7d3bdf6a65c.jpg",
+  "Taii Wakeen, Perfect Shot": "front/1/6/1643af0b-fcbf-4636-8c50-77ec77eaa34d.jpg",
+  "Kaalia of the Vast": "front/e/7/e71c8c39-3fbb-4a42-9cf6-b3224f5a56fc.jpg",
+  "Lathril, Blade of the Elves": "front/8/d/8d4e5480-a287-4a25-b855-a26dae555b1c.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -4695,7 +4698,7 @@
   "tymna-the-weaver",
   "winota-joiner-of-forces"
  ],
- "generado": "2026-12-14",
+ "generado": "2026-12-15",
  "torneos": [
   {
    "id": "2026-11-22-INTILINCE-B5",
@@ -4805,6 +4808,16 @@
    "ciudad": "Lima",
    "jugadores": 11,
    "tipo": "cEDH",
+   "link": null
+  },
+  {
+   "id": "2026-12-14-INTILINCE-B2",
+   "fecha": "2026-12-14",
+   "bracket": "B2",
+   "tienda": "IntiTech Lince",
+   "ciudad": "Lima",
+   "jugadores": 8,
+   "tipo": "Commander B2",
    "link": null
   }
  ],
@@ -5324,6 +5337,27 @@
    "nombre": "Sen Triplets",
    "bracket": "B5",
    "colores": "WUB",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Taii Wakeen, Perfect Shot",
+   "bracket": "B2",
+   "colores": "RW",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Kaalia of the Vast",
+   "bracket": "B2",
+   "colores": "WBR",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Lathril, Blade of the Elves",
+   "bracket": "B2",
+   "colores": "BG",
    "estrategia": null,
    "carta": null
   }
@@ -7252,6 +7286,110 @@
    "dr": null,
    "lista": null,
    "vpo": 31.9
+  },
+  {
+   "torneo": "2026-12-14-INTILINCE-B2",
+   "jugador": "Luis Acevedo (Sapito)",
+   "comandante": "Taii Wakeen, Perfect Shot",
+   "estrategia": null,
+   "puesto": 1,
+   "puntos": 10,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 36.11
+  },
+  {
+   "torneo": "2026-12-14-INTILINCE-B2",
+   "jugador": "Royalito McRoyal",
+   "comandante": "Sergeant John Benton",
+   "estrategia": null,
+   "puesto": 2,
+   "puntos": 7,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 41.67
+  },
+  {
+   "torneo": "2026-12-14-INTILINCE-B2",
+   "jugador": "Enzo Pizzino",
+   "comandante": "Bello, Bard of the Brambles",
+   "estrategia": null,
+   "puesto": 3,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 41.67
+  },
+  {
+   "torneo": "2026-12-14-INTILINCE-B2",
+   "jugador": "Cafelo",
+   "comandante": "Raffine, Scheming Seer",
+   "estrategia": null,
+   "puesto": 4,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 41.67
+  },
+  {
+   "torneo": "2026-12-14-INTILINCE-B2",
+   "jugador": "Stefano Conroy",
+   "comandante": "Henzie \"Toolbox\" Torre",
+   "estrategia": null,
+   "puesto": 5,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 36.11
+  },
+  {
+   "torneo": "2026-12-14-INTILINCE-B2",
+   "jugador": "Jorge Alejandro",
+   "comandante": "Kaalia of the Vast",
+   "estrategia": null,
+   "puesto": 6,
+   "puntos": 3,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 47.22
+  },
+  {
+   "torneo": "2026-12-14-INTILINCE-B2",
+   "jugador": "Gunter Burghardt",
+   "comandante": "Lathril, Blade of the Elves",
+   "estrategia": null,
+   "puesto": 7,
+   "puntos": 3,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 47.22
+  },
+  {
+   "torneo": "2026-12-14-INTILINCE-B2",
+   "jugador": "Pedro Andrade",
+   "comandante": "Ghoulcaller Gisa",
+   "estrategia": null,
+   "puesto": 8,
+   "puntos": 3,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 41.67
   }
  ]
 }
