@@ -4685,7 +4685,12 @@
   "Terra, Magical Adept": "front/f/b/fbd447aa-588d-4c4d-925e-a7d3bdf6a65c.jpg",
   "Taii Wakeen, Perfect Shot": "front/1/6/1643af0b-fcbf-4636-8c50-77ec77eaa34d.jpg",
   "Kaalia of the Vast": "front/e/7/e71c8c39-3fbb-4a42-9cf6-b3224f5a56fc.jpg",
-  "Lathril, Blade of the Elves": "front/8/d/8d4e5480-a287-4a25-b855-a26dae555b1c.jpg"
+  "Lathril, Blade of the Elves": "front/8/d/8d4e5480-a287-4a25-b855-a26dae555b1c.jpg",
+  "Dathon, His Heart Open": "front/f/2/f2fe4663-eaaf-42c3-90f9-07e68129352c.jpg",
+  "Pantlaza, Sun-Favored": "front/2/5/2524645e-b066-4351-885b-10faa8d819d7.jpg",
+  "Frodo, Adventurous Hobbit": "front/3/2/328df403-7428-4b17-bdd1-9759fc0f32d8.jpg",
+  "Sam, Loyal Attendant": "front/6/8/687a2b76-3f05-4732-bd9b-513d06d16300.jpg",
+  "Peter Parker // Amazing Spider-Man": "front/3/c/3ce33422-5dba-4a42-8375-dd8ccc692a7b.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -5368,6 +5373,34 @@
    "nombre": "Lathril, Blade of the Elves",
    "bracket": "B2",
    "colores": "BG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Dathon, His Heart Open",
+   "bracket": "B2",
+   "colores": "URG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Pantlaza, Sun-Favored",
+   "bracket": "B2",
+   "colores": "WRG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Frodo, Adventurous Hobbit + Sam, Loyal Attendant",
+   "bracket": "B2",
+   "colores": "WBG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Peter Parker // Amazing Spider-Man",
+   "bracket": "B2",
+   "colores": "WUG",
    "estrategia": null,
    "carta": null
   }
@@ -7404,7 +7437,7 @@
   {
    "torneo": "2026-12-15-INTILINCE-B2",
    "jugador": "Piero Albino",
-   "comandante": "Desconocido",
+   "comandante": "Dathon, His Heart Open",
    "estrategia": null,
    "puesto": 1,
    "puntos": 9,
@@ -7430,7 +7463,7 @@
   {
    "torneo": "2026-12-15-INTILINCE-B2",
    "jugador": "Felipe Bernales",
-   "comandante": "Desconocido",
+   "comandante": "Helga, Skittish Seer",
    "estrategia": null,
    "puesto": 3,
    "puntos": 7,
@@ -7443,7 +7476,7 @@
   {
    "torneo": "2026-12-15-INTILINCE-B2",
    "jugador": "Raymi Jose Alosilla Cuba",
-   "comandante": "Desconocido",
+   "comandante": "Imoti, Celebrant of Bounty",
    "estrategia": null,
    "puesto": 4,
    "puntos": 4,
@@ -7456,7 +7489,7 @@
   {
    "torneo": "2026-12-15-INTILINCE-B2",
    "jugador": "Plátano Plátano",
-   "comandante": "Desconocido",
+   "comandante": "Pantlaza, Sun-Favored",
    "estrategia": null,
    "puesto": 5,
    "puntos": 1,
@@ -7469,7 +7502,7 @@
   {
    "torneo": "2026-12-15-INTILINCE-B2",
    "jugador": "Kelvin",
-   "comandante": "Desconocido",
+   "comandante": "Frodo, Adventurous Hobbit + Sam, Loyal Attendant",
    "estrategia": null,
    "puesto": 6,
    "puntos": 1,
@@ -7482,7 +7515,7 @@
   {
    "torneo": "2026-12-15-INTILINCE-B2",
    "jugador": "Julio Asmat",
-   "comandante": "Desconocido",
+   "comandante": "Peter Parker // Amazing Spider-Man",
    "estrategia": null,
    "puesto": 7,
    "puntos": 1,
@@ -7495,7 +7528,7 @@
   {
    "torneo": "2026-12-15-INTILINCE-B2",
    "jugador": "Jorge Okamura",
-   "comandante": "Desconocido",
+   "comandante": "Valgavoth, Harrower of Souls",
    "estrategia": null,
    "puesto": 8,
    "puntos": 0,
