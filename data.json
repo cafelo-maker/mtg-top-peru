@@ -4698,7 +4698,7 @@
   "tymna-the-weaver",
   "winota-joiner-of-forces"
  ],
- "generado": "2026-12-15",
+ "generado": "2026-12-16",
  "torneos": [
   {
    "id": "2026-11-22-INTILINCE-B5",
@@ -4813,6 +4813,16 @@
   {
    "id": "2026-12-14-INTILINCE-B2",
    "fecha": "2026-12-14",
+   "bracket": "B2",
+   "tienda": "IntiTech Lince",
+   "ciudad": "Lima",
+   "jugadores": 8,
+   "tipo": "Commander B2",
+   "link": null
+  },
+  {
+   "id": "2026-12-15-INTILINCE-B2",
+   "fecha": "2026-12-15",
    "bracket": "B2",
    "tienda": "IntiTech Lince",
    "ciudad": "Lima",
@@ -7390,6 +7400,110 @@
    "dr": null,
    "lista": null,
    "vpo": 41.67
+  },
+  {
+   "torneo": "2026-12-15-INTILINCE-B2",
+   "jugador": "Piero Albino",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 1,
+   "puntos": 9,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-15-INTILINCE-B2",
+   "jugador": "Pedro Andrade",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 2,
+   "puntos": 7,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-15-INTILINCE-B2",
+   "jugador": "Felipe Bernales",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 3,
+   "puntos": 7,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-15-INTILINCE-B2",
+   "jugador": "Raymi Jose Alosilla Cuba",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 4,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-15-INTILINCE-B2",
+   "jugador": "Plátano Plátano",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 5,
+   "puntos": 1,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-15-INTILINCE-B2",
+   "jugador": "Kelvin",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 6,
+   "puntos": 1,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-15-INTILINCE-B2",
+   "jugador": "Julio Asmat",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 7,
+   "puntos": 1,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-12-15-INTILINCE-B2",
+   "jugador": "Jorge Okamura",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 8,
+   "puntos": 0,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
   }
  ]
 }
