@@ -4690,7 +4690,11 @@
   "Pantlaza, Sun-Favored": "front/2/5/2524645e-b066-4351-885b-10faa8d819d7.jpg",
   "Frodo, Adventurous Hobbit": "front/3/2/328df403-7428-4b17-bdd1-9759fc0f32d8.jpg",
   "Sam, Loyal Attendant": "front/6/8/687a2b76-3f05-4732-bd9b-513d06d16300.jpg",
-  "Peter Parker // Amazing Spider-Man": "front/3/c/3ce33422-5dba-4a42-8375-dd8ccc692a7b.jpg"
+  "Peter Parker // Amazing Spider-Man": "front/3/c/3ce33422-5dba-4a42-8375-dd8ccc692a7b.jpg",
+  "Cloud, Midgar Mercenary": "front/2/c/2cf7e8a3-fad7-413d-b17c-7519a9cf5fb5.jpg",
+  "Ghyrson Starn, Kelermorph": "front/f/a/fa7349d9-c82f-4cf8-a852-92168d1f4966.jpg",
+  "Norman Osborn // Green Goblin": "front/d/5/d5c53af9-7150-4e78-8771-2de7980aa307.jpg",
+  "Tifa Lockhart": "front/f/b/fb781323-2746-405d-a9b2-e778c037a6e9.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -4703,7 +4707,7 @@
   "tymna-the-weaver",
   "winota-joiner-of-forces"
  ],
- "generado": "2026-12-16",
+ "generado": "2026-12-17",
  "torneos": [
   {
    "id": "2026-11-22-INTILINCE-B5",
@@ -4833,6 +4837,16 @@
    "ciudad": "Lima",
    "jugadores": 8,
    "tipo": "Commander B2",
+   "link": null
+  },
+  {
+   "id": "2026-12-16-INTILINCE-DC",
+   "fecha": "2026-12-16",
+   "bracket": "DC",
+   "tienda": "IntiTech Lince",
+   "ciudad": "Lima",
+   "jugadores": 10,
+   "tipo": "Duel Commander",
    "link": null
   }
  ],
@@ -5401,6 +5415,48 @@
    "nombre": "Peter Parker // Amazing Spider-Man",
    "bracket": "B2",
    "colores": "WUG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Cloud, Midgar Mercenary",
+   "bracket": "DC",
+   "colores": "W",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Terra, Magical Adept",
+   "bracket": "DC",
+   "colores": "WUBRG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Ghyrson Starn, Kelermorph",
+   "bracket": "DC",
+   "colores": "UR",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Norman Osborn // Green Goblin",
+   "bracket": "DC",
+   "colores": "UBR",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Tifa Lockhart",
+   "bracket": "DC",
+   "colores": "G",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Acererak the Archlich",
+   "bracket": "DC",
+   "colores": "B",
    "estrategia": null,
    "carta": null
   }
@@ -7189,7 +7245,7 @@
   },
   {
    "torneo": "2026-12-13-INTILINCE-B5",
-   "jugador": "Jorge H",
+   "jugador": "Jorge Huaytan",
    "comandante": "Yuriko, the Tiger's Shadow",
    "estrategia": null,
    "puesto": 1,
@@ -7537,6 +7593,136 @@
    "dr": null,
    "lista": null,
    "vpo": null
+  },
+  {
+   "torneo": "2026-12-16-INTILINCE-DC",
+   "jugador": "Oscar Miles",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 1,
+   "puntos": 10,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 54.1
+  },
+  {
+   "torneo": "2026-12-16-INTILINCE-DC",
+   "jugador": "José Zavala",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 2,
+   "puntos": 9,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 54.1
+  },
+  {
+   "torneo": "2026-12-16-INTILINCE-DC",
+   "jugador": "Cafelo",
+   "comandante": "Cloud, Midgar Mercenary",
+   "estrategia": null,
+   "puesto": 3,
+   "puntos": 8,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 41.6
+  },
+  {
+   "torneo": "2026-12-16-INTILINCE-DC",
+   "jugador": "Jorge Enrique Ayala Centurión",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 4,
+   "puntos": 7,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 58.3
+  },
+  {
+   "torneo": "2026-12-16-INTILINCE-DC",
+   "jugador": "Javier Helguero",
+   "comandante": "Terra, Magical Adept",
+   "estrategia": null,
+   "puesto": 5,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 54
+  },
+  {
+   "torneo": "2026-12-16-INTILINCE-DC",
+   "jugador": "Jonathan A.",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 6,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 54.1
+  },
+  {
+   "torneo": "2026-12-16-INTILINCE-DC",
+   "jugador": "Reiser Sánchez",
+   "comandante": "Norman Osborn // Green Goblin",
+   "estrategia": null,
+   "puesto": 7,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 49.9
+  },
+  {
+   "torneo": "2026-12-16-INTILINCE-DC",
+   "jugador": "Alejandro Bravo",
+   "comandante": "Ghyrson Starn, Kelermorph",
+   "estrategia": null,
+   "puesto": 8,
+   "puntos": 3,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 56.2
+  },
+  {
+   "torneo": "2026-12-16-INTILINCE-DC",
+   "jugador": "Jorge Huaytan",
+   "comandante": "Tifa Lockhart",
+   "estrategia": null,
+   "puesto": 9,
+   "puntos": 3,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 39.4
+  },
+  {
+   "torneo": "2026-12-16-INTILINCE-DC",
+   "jugador": "Martin Segura",
+   "comandante": "Acererak the Archlich",
+   "estrategia": null,
+   "puesto": 10,
+   "puntos": 0,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 54.1
   }
  ]
 }
