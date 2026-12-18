@@ -4697,7 +4697,11 @@
   "Tifa Lockhart": "front/f/b/fb781323-2746-405d-a9b2-e778c037a6e9.jpg",
   "Malcolm, Alluring Scoundrel": "front/1/9/19d6834d-afa3-4747-a62d-0654f4d9729f.jpg",
   "King T'Challa // Black Panther, Hope Enduring": "front/a/d/add7d3ce-aa58-4da0-8c2a-cfd01c3a8975.jpg",
-  "Vash, Freelance Archaeologist": "front/d/1/d1f51765-f336-4ca2-a0f5-e42dc352c0fa.jpg"
+  "Vash, Freelance Archaeologist": "front/d/1/d1f51765-f336-4ca2-a0f5-e42dc352c0fa.jpg",
+  "Jodah, the Unifier": "front/e/4/e4b1aa1e-b4e3-4346-8937-76b312501c70.jpg",
+  "Sidisi, Brood Tyrant": "front/6/b/6b8e44d4-db67-4bf4-97c0-ffe6a0eb2954.jpg",
+  "Bruenor Battlehammer": "front/5/3/53e1eb00-412e-4c25-bc7b-6d074330fd97.jpg",
+  "Y'shtola, Night's Blessed": "front/c/7/c7f2c2d5-e052-49e8-b5de-712858c2ea78.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -4710,7 +4714,7 @@
   "tymna-the-weaver",
   "winota-joiner-of-forces"
  ],
- "generado": "2026-12-17",
+ "generado": "2026-12-18",
  "torneos": [
   {
    "id": "2026-11-22-INTILINCE-B5",
@@ -4850,6 +4854,16 @@
    "ciudad": "Lima",
    "jugadores": 10,
    "tipo": "Duel Commander",
+   "link": null
+  },
+  {
+   "id": "2026-12-17-INTILINCE-B2",
+   "fecha": "2026-12-17",
+   "bracket": "B2",
+   "tienda": "IntiTech Lince",
+   "ciudad": "Lima",
+   "jugadores": 12,
+   "tipo": "Commander B2",
    "link": null
   }
  ],
@@ -5481,6 +5495,34 @@
    "nombre": "Vash, Freelance Archaeologist",
    "bracket": "DC",
    "colores": "BG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Jodah, the Unifier",
+   "bracket": "B2",
+   "colores": "WUBRG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Sidisi, Brood Tyrant",
+   "bracket": "B2",
+   "colores": "UBG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Bruenor Battlehammer",
+   "bracket": "B2",
+   "colores": "RW",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Y'shtola, Night's Blessed",
+   "bracket": "B2",
+   "colores": "WUB",
    "estrategia": null,
    "carta": null
   }
@@ -7747,6 +7789,162 @@
    "dr": null,
    "lista": null,
    "vpo": 54.1
+  },
+  {
+   "torneo": "2026-12-17-INTILINCE-B2",
+   "jugador": "Enzo Pizzino",
+   "comandante": "Bello, Bard of the Brambles",
+   "estrategia": null,
+   "puesto": 1,
+   "puntos": 9,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 38.89
+  },
+  {
+   "torneo": "2026-12-17-INTILINCE-B2",
+   "jugador": "Julio Asmat",
+   "comandante": "Jodah, the Unifier",
+   "estrategia": null,
+   "puesto": 2,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 42.22
+  },
+  {
+   "torneo": "2026-12-17-INTILINCE-B2",
+   "jugador": "Vash",
+   "comandante": "Abomination of Llanowar",
+   "estrategia": null,
+   "puesto": 3,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 35.48
+  },
+  {
+   "torneo": "2026-12-17-INTILINCE-B2",
+   "jugador": "Felipe Bernales",
+   "comandante": "Helga, Skittish Seer",
+   "estrategia": null,
+   "puesto": 4,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 32.62
+  },
+  {
+   "torneo": "2026-12-17-INTILINCE-B2",
+   "jugador": "Pedro Andrade",
+   "comandante": "Ghoulcaller Gisa",
+   "estrategia": null,
+   "puesto": 5,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 44.05
+  },
+  {
+   "torneo": "2026-12-17-INTILINCE-B2",
+   "jugador": "Rickard Ponce",
+   "comandante": "Evelyn, the Covetous",
+   "estrategia": null,
+   "puesto": 6,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 42.62
+  },
+  {
+   "torneo": "2026-12-17-INTILINCE-B2",
+   "jugador": "Raymi Jose Alosilla Cuba",
+   "comandante": "Sidisi, Brood Tyrant",
+   "estrategia": null,
+   "puesto": 7,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 39.76
+  },
+  {
+   "torneo": "2026-12-17-INTILINCE-B2",
+   "jugador": "José Zavala",
+   "comandante": "Selvala, Heart of the Wilds",
+   "estrategia": null,
+   "puesto": 8,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 31.9
+  },
+  {
+   "torneo": "2026-12-17-INTILINCE-B2",
+   "jugador": "Eduardo Barrenechea",
+   "comandante": "Bruenor Battlehammer",
+   "estrategia": null,
+   "puesto": 9,
+   "puntos": 3,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 45.83
+  },
+  {
+   "torneo": "2026-12-17-INTILINCE-B2",
+   "jugador": "Chachir",
+   "comandante": "Muldrotha, the Gravetide",
+   "estrategia": null,
+   "puesto": 10,
+   "puntos": 3,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 33.89
+  },
+  {
+   "torneo": "2026-12-17-INTILINCE-B2",
+   "jugador": "Martin Segura",
+   "comandante": "Y'shtola, Night's Blessed",
+   "estrategia": null,
+   "puesto": 11,
+   "puntos": 1,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 39.44
+  },
+  {
+   "torneo": "2026-12-17-INTILINCE-B2",
+   "jugador": "Luis Acevedo (Sapito)",
+   "comandante": "Taii Wakeen, Perfect Shot",
+   "estrategia": null,
+   "puesto": 12,
+   "puntos": 0,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 32.5
   }
  ]
 }
