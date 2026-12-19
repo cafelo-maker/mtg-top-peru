@@ -145,6 +145,8 @@ td.w .cmd{display:inline}
 .chip:hover{border-color:var(--accent)}
 .chip.on{background:var(--accent);color:#14110a;border-color:var(--accent)}
 .chip .pips{margin-right:6px}
+.jfmt{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+.jfmt .chip i{font-style:normal;opacity:.65;margin-left:6px;font-variant-numeric:tabular-nums}
 .note{font-size:13px;color:var(--muted);max-width:72ch}
 .empty{padding:28px;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:8px}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:32px}
@@ -442,6 +444,7 @@ const fmtName = c => (BYCODE[c]||{name:c||"–"}).name;
 const isCmdName = n => { const c = DB.cmdIndex[n]; return !c || !BYCODE[c.bracket] || BYCODE[c.bracket].cmd; };
 const unitLabel = code => (BYCODE[code]&&!BYCODE[code].cmd) ? "Arquetipo" : "Comandante";
 const PERIODS = [["todo","Todo"],["12m","12 meses"],["3m","3 meses"],["1m","1 mes"]];
+let jugFmt = "", jugFmtId = "";
 let DB = null, period = "todo", colorFilter = "", sortBy = "tier", minN = 0, viewMode = "cards";
 try{ viewMode = localStorage.getItem("vista") || "cards"; }catch(e){}
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -721,10 +724,15 @@ const views = {
         <span class="line"><span>Puesto <b style="color:var(--ink)">${esc(r.puesto)} / ${r.t.jugadores??"–"}</b></span><span>PR <b style="color:var(--ink)">${dec(r.pr)}</b></span>${listaChip(r)}</span></a>`).join("")}</div></section>`;
   },
   jugador(id){
-    const rs = DB.resultados.filter(r=>slug(r.jugador)===id).sort((a,b)=>(b.fecha||"").localeCompare(a.fecha||""));
-    if(!rs.length) return notFound();
+    const all = DB.resultados.filter(r=>slug(r.jugador)===id).sort((a,b)=>(b.fecha||"").localeCompare(a.fecha||""));
+    if(!all.length) return notFound();
+    if(jugFmtId!==id){ jugFmtId=id; jugFmt=""; }
+    const fmts = Object.values(BR).map(x=>x.code).filter(c=>all.some(r=>r.bracket===c));
+    if(jugFmt && !fmts.includes(jugFmt)) jugFmt="";
+    const rs = jugFmt ? all.filter(r=>r.bracket===jugFmt) : all;
     const prs = rs.filter(r=>r.pr!=null).map(r=>r.pr);
-    return `<section><div class="kicker">Jugador</div><h1>${esc(rs[0].jugador)}</h1>
+    const filtro = fmts.length>1 ? `<div class="jfmt" role="group" aria-label="Filtrar por formato"><button class="chip ${jugFmt?"":"on"}" data-jfmt="">Todos <i>${all.length}</i></button>${fmts.map(c=>`<button class="chip ${jugFmt===c?"on":""}" data-jfmt="${c}">${esc(fmtName(c))} <i>${all.filter(r=>r.bracket===c).length}</i></button>`).join("")}</div>` : "";
+    return `<section><div class="kicker">Jugador</div><h1>${esc(all[0].jugador)}</h1>${filtro}
       <div class="stats"><div class="stat"><b>${rs.length}</b><span>Torneos</span></div><div class="stat"><b>${rs.filter(r=>r.win).length}</b><span>Ganados</span></div>
       <div class="stat"><b>${dec(prs.reduce((a,b)=>a+b,0)/(prs.length||1))}</b><span>PR promedio</span></div></div></section>
       <section><h2>Historial</h2><div class="tbl"><table><thead><tr><th>Fecha</th><th>Torneo</th><th>Mazo</th><th class="n">Puesto</th>${rs.some(r=>listaHref(r))?`<th>Lista</th>`:""}</tr></thead><tbody>
@@ -1251,6 +1259,7 @@ function route(){
   app.querySelectorAll("[data-period]").forEach(b => b.onclick = () => { period=b.dataset.period; route(); });
   app.querySelectorAll("[data-color]").forEach(b => b.onclick = () => { colorFilter=b.dataset.color; route(); });
   app.querySelectorAll("[data-mana]").forEach(b => b.onclick = () => { const c=b.dataset.mana; colorFilter = colorFilter.includes(c) ? colorFilter.replace(c,"") : colorFilter+c; route(); });
+  app.querySelectorAll("[data-jfmt]").forEach(b => b.onclick = () => { jugFmt=b.dataset.jfmt; route(); });
   app.querySelectorAll("[data-view]").forEach(b => b.onclick = () => { viewMode=b.dataset.view; try{localStorage.setItem("vista",viewMode)}catch(e){} route(); });
   const fs = document.getElementById("f-sort"); if(fs) fs.onchange = () => { sortBy=fs.value; route(); };
   const fp = document.getElementById("f-period"); if(fp) fp.onchange = () => { period=fp.value; route(); };
