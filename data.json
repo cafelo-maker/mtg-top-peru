@@ -4708,7 +4708,8 @@
   "Breya, Etherium Shaper": "front/8/b/8bf3929c-957f-4ea2-a27d-7d53979844af.jpg",
   "Magda, Brazen Outlaw": "front/0/7/079e6263-e54c-4899-a336-5315909b9322.jpg",
   "Brigid, Clachan's Heart // Brigid, Doun's Mind": "front/c/b/cb7d5bbb-4f68-4e38-8bb0-a95af21b24c8.jpg",
-  "Smaug the Magnificent": "front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.jpg"
+  "Smaug the Magnificent": "front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.jpg",
+  "Gorma, the Gullet": "front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -5589,6 +5590,13 @@
    "nombre": "Smaug the Magnificent",
    "bracket": "B5",
    "colores": "R",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Gorma, the Gullet",
+   "bracket": "B5",
+   "colores": "BG",
    "estrategia": null,
    "carta": null
   }
@@ -8184,7 +8192,7 @@
   {
    "torneo": "2026-12-18-MAZMORRA-B5",
    "jugador": "Juan Navarro",
-   "comandante": "Desconocido",
+   "comandante": "Gorma, the Gullet",
    "estrategia": null,
    "puesto": 14,
    "puntos": 4,
