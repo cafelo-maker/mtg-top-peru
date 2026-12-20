@@ -4709,7 +4709,15 @@
   "Magda, Brazen Outlaw": "front/0/7/079e6263-e54c-4899-a336-5315909b9322.jpg",
   "Brigid, Clachan's Heart // Brigid, Doun's Mind": "front/c/b/cb7d5bbb-4f68-4e38-8bb0-a95af21b24c8.jpg",
   "Smaug the Magnificent": "front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.jpg",
-  "Gorma, the Gullet": "front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.jpg"
+  "Gorma, the Gullet": "front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.jpg",
+  "The Rack": "front/6/9/696d1e25-5c25-4522-b085-90d49fe23a18.jpg",
+  "Urza's Tower": "front/1/e/1e9f09b3-dd2d-4ba9-a57e-4f3c1793f752.jpg",
+  "Cranial Plating": "front/e/1/e1375f17-bc25-4a65-98b7-4785bbdbe974.jpg",
+  "Monastery Swiftspear": "front/d/6/d6bfa227-4309-40ed-952c-279595eab17e.jpg",
+  "Murktide Regent": "front/2/0/20c4aae1-7665-4df7-bd51-a1d95bf8a17d.jpg",
+  "Guide of Souls": "front/7/6/76c3cad2-1e25-4abe-878d-9194de6fcc27.jpg",
+  "Teferi, Time Raveler": "front/6/6/662fe50f-d75c-422c-8c6c-1f9b5c4ba21f.jpg",
+  "Archon of Cruelty": "front/9/5/95ff951b-a098-409c-86c8-373b6c9f8331.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -4722,7 +4730,7 @@
   "tymna-the-weaver",
   "winota-joiner-of-forces"
  ],
- "generado": "2026-12-19",
+ "generado": "2026-12-20",
  "torneos": [
   {
    "id": "2026-11-22-INTILINCE-B5",
@@ -4882,6 +4890,16 @@
    "ciudad": "Lima",
    "jugadores": 24,
    "tipo": "cEDH",
+   "link": null
+  },
+  {
+   "id": "2026-12-20-KINGOFCARDS-MOD",
+   "fecha": "2026-12-20",
+   "bracket": "MOD",
+   "tienda": "King of Cards",
+   "ciudad": "Lima",
+   "jugadores": 13,
+   "tipo": "Modern",
    "link": null
   }
  ],
@@ -5599,6 +5617,62 @@
    "colores": "BG",
    "estrategia": null,
    "carta": null
+  },
+  {
+   "nombre": "8-Rack",
+   "bracket": "MOD",
+   "colores": "B",
+   "estrategia": null,
+   "carta": "The Rack"
+  },
+  {
+   "nombre": "Tron",
+   "bracket": "MOD",
+   "colores": "",
+   "estrategia": null,
+   "carta": "Urza's Tower"
+  },
+  {
+   "nombre": "Affinity",
+   "bracket": "MOD",
+   "colores": "",
+   "estrategia": null,
+   "carta": "Cranial Plating"
+  },
+  {
+   "nombre": "Prowess",
+   "bracket": "MOD",
+   "colores": "R",
+   "estrategia": null,
+   "carta": "Monastery Swiftspear"
+  },
+  {
+   "nombre": "Dimir Murktide",
+   "bracket": "MOD",
+   "colores": "UB",
+   "estrategia": null,
+   "carta": "Murktide Regent"
+  },
+  {
+   "nombre": "Boros Energy",
+   "bracket": "MOD",
+   "colores": "RW",
+   "estrategia": null,
+   "carta": "Guide of Souls"
+  },
+  {
+   "nombre": "Azorius Control",
+   "bracket": "MOD",
+   "colores": "WU",
+   "estrategia": null,
+   "carta": "Teferi, Time Raveler"
+  },
+  {
+   "nombre": "Grixis Reanimator",
+   "bracket": "MOD",
+   "colores": "UBR",
+   "estrategia": null,
+   "carta": "Archon of Cruelty"
   }
  ],
  "resultados": [
@@ -8331,6 +8405,175 @@
    "dr": null,
    "lista": null,
    "vpo": null
+  },
+  {
+   "torneo": "2026-12-20-KINGOFCARDS-MOD",
+   "jugador": "Jose Vargas",
+   "comandante": "8-Rack",
+   "estrategia": null,
+   "puesto": 1,
+   "puntos": 10,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 66.6
+  },
+  {
+   "torneo": "2026-12-20-KINGOFCARDS-MOD",
+   "jugador": "Diego Bellido",
+   "comandante": "Tron",
+   "estrategia": null,
+   "puesto": 2,
+   "puntos": 10,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 49.8
+  },
+  {
+   "torneo": "2026-12-20-KINGOFCARDS-MOD",
+   "jugador": "Giancarlo B.",
+   "comandante": "Affinity",
+   "estrategia": null,
+   "puesto": 3,
+   "puntos": 9,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 58.3
+  },
+  {
+   "torneo": "2026-12-20-KINGOFCARDS-MOD",
+   "jugador": "Cafelo",
+   "comandante": "Prowess",
+   "estrategia": null,
+   "puesto": 4,
+   "puntos": 9,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 54.1
+  },
+  {
+   "torneo": "2026-12-20-KINGOFCARDS-MOD",
+   "jugador": "Luis Rivera",
+   "comandante": "Dimir Murktide",
+   "estrategia": null,
+   "puesto": 5,
+   "puntos": 9,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 37.3
+  },
+  {
+   "torneo": "2026-12-20-KINGOFCARDS-MOD",
+   "jugador": "José Zavala",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 6,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 69.4
+  },
+  {
+   "torneo": "2026-12-20-KINGOFCARDS-MOD",
+   "jugador": "Oscar Hinostroza",
+   "comandante": "Boros Energy",
+   "estrategia": null,
+   "puesto": 7,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 61
+  },
+  {
+   "torneo": "2026-12-20-KINGOFCARDS-MOD",
+   "jugador": "Dayana Zegarra",
+   "comandante": "Azorius Control",
+   "estrategia": null,
+   "puesto": 8,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 54
+  },
+  {
+   "torneo": "2026-12-20-KINGOFCARDS-MOD",
+   "jugador": "Jose Vasquez",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 9,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 47.8
+  },
+  {
+   "torneo": "2026-12-20-KINGOFCARDS-MOD",
+   "jugador": "Francisco Sánchez",
+   "comandante": "Prowess",
+   "estrategia": null,
+   "puesto": 10,
+   "puntos": 3,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 77.8
+  },
+  {
+   "torneo": "2026-12-20-KINGOFCARDS-MOD",
+   "jugador": "Emiliano Rojas",
+   "comandante": "Tron",
+   "estrategia": null,
+   "puesto": 11,
+   "puntos": 3,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 64.6
+  },
+  {
+   "torneo": "2026-12-20-KINGOFCARDS-MOD",
+   "jugador": "Alejandro Vera",
+   "comandante": "Grixis Reanimator",
+   "estrategia": null,
+   "puesto": 12,
+   "puntos": 3,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 55.4
+  },
+  {
+   "torneo": "2026-12-20-KINGOFCARDS-MOD",
+   "jugador": "Fernando E.",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 13,
+   "puntos": 3,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 52
   }
  ]
 }
