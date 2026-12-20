@@ -4718,7 +4718,8 @@
   "Guide of Souls": "front/7/6/76c3cad2-1e25-4abe-878d-9194de6fcc27.jpg",
   "Teferi, Time Raveler": "front/6/6/662fe50f-d75c-422c-8c6c-1f9b5c4ba21f.jpg",
   "Archon of Cruelty": "front/9/5/95ff951b-a098-409c-86c8-373b6c9f8331.jpg",
-  "Elvish Archdruid": "front/0/0/006ff5a3-355b-4a7d-b402-bb3c8d32a585.jpg"
+  "Elvish Archdruid": "front/0/0/006ff5a3-355b-4a7d-b402-bb3c8d32a585.jpg",
+  "Cori-Steel Cutter": "front/4/9/490eb213-9ae2-4b45-abec-6f1dfc83792a.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -5645,7 +5646,7 @@
    "bracket": "MOD",
    "colores": "UR",
    "estrategia": null,
-   "carta": "Monastery Swiftspear"
+   "carta": "Cori-Steel Cutter"
   },
   {
    "nombre": "Dimir Murktide",
