@@ -5665,9 +5665,9 @@
    "carta": "Guide of Souls"
   },
   {
-   "nombre": "Azorius Control",
+   "nombre": "Dimir Control",
    "bracket": "MOD",
-   "colores": "WU",
+   "colores": "UB",
    "estrategia": null,
    "carta": "Murktide Regent"
   },
@@ -8518,7 +8518,7 @@
   {
    "torneo": "2026-12-20-KINGOFCARDS-MOD",
    "jugador": "Dayana Zegarra",
-   "comandante": "Azorius Control",
+   "comandante": "Dimir Control",
    "estrategia": null,
    "puesto": 8,
    "puntos": 6,
