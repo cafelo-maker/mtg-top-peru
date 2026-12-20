@@ -4717,7 +4717,8 @@
   "Murktide Regent": "front/2/0/20c4aae1-7665-4df7-bd51-a1d95bf8a17d.jpg",
   "Guide of Souls": "front/7/6/76c3cad2-1e25-4abe-878d-9194de6fcc27.jpg",
   "Teferi, Time Raveler": "front/6/6/662fe50f-d75c-422c-8c6c-1f9b5c4ba21f.jpg",
-  "Archon of Cruelty": "front/9/5/95ff951b-a098-409c-86c8-373b6c9f8331.jpg"
+  "Archon of Cruelty": "front/9/5/95ff951b-a098-409c-86c8-373b6c9f8331.jpg",
+  "Elvish Archdruid": "front/0/0/006ff5a3-355b-4a7d-b402-bb3c8d32a585.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -5640,9 +5641,9 @@
    "carta": "Cranial Plating"
   },
   {
-   "nombre": "Prowess",
+   "nombre": "Izzet Prowess",
    "bracket": "MOD",
-   "colores": "R",
+   "colores": "UR",
    "estrategia": null,
    "carta": "Monastery Swiftspear"
   },
@@ -5673,6 +5674,13 @@
    "colores": "UBR",
    "estrategia": null,
    "carta": "Archon of Cruelty"
+  },
+  {
+   "nombre": "Elves",
+   "bracket": "MOD",
+   "colores": "G",
+   "estrategia": null,
+   "carta": "Elvish Archdruid"
   }
  ],
  "resultados": [
@@ -8434,7 +8442,7 @@
   },
   {
    "torneo": "2026-12-20-KINGOFCARDS-MOD",
-   "jugador": "Giancarlo B.",
+   "jugador": "Giancarlo Bocanegra",
    "comandante": "Affinity",
    "estrategia": null,
    "puesto": 3,
@@ -8448,7 +8456,7 @@
   {
    "torneo": "2026-12-20-KINGOFCARDS-MOD",
    "jugador": "Cafelo",
-   "comandante": "Prowess",
+   "comandante": "Izzet Prowess",
    "estrategia": null,
    "puesto": 4,
    "puntos": 9,
@@ -8474,7 +8482,7 @@
   {
    "torneo": "2026-12-20-KINGOFCARDS-MOD",
    "jugador": "José Zavala",
-   "comandante": "Desconocido",
+   "comandante": "Elves",
    "estrategia": null,
    "puesto": 6,
    "puntos": 6,
@@ -8526,7 +8534,7 @@
   {
    "torneo": "2026-12-20-KINGOFCARDS-MOD",
    "jugador": "Francisco Sánchez",
-   "comandante": "Prowess",
+   "comandante": "Izzet Prowess",
    "estrategia": null,
    "puesto": 10,
    "puntos": 3,
@@ -8565,7 +8573,7 @@
   {
    "torneo": "2026-12-20-KINGOFCARDS-MOD",
    "jugador": "Fernando E.",
-   "comandante": "Desconocido",
+   "comandante": "Boros Energy",
    "estrategia": null,
    "puesto": 13,
    "puntos": 3,
