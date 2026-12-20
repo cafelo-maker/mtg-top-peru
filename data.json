@@ -4719,7 +4719,9 @@
   "Teferi, Time Raveler": "front/6/6/662fe50f-d75c-422c-8c6c-1f9b5c4ba21f.jpg",
   "Archon of Cruelty": "front/9/5/95ff951b-a098-409c-86c8-373b6c9f8331.jpg",
   "Elvish Archdruid": "front/0/0/006ff5a3-355b-4a7d-b402-bb3c8d32a585.jpg",
-  "Cori-Steel Cutter": "front/4/9/490eb213-9ae2-4b45-abec-6f1dfc83792a.jpg"
+  "Cori-Steel Cutter": "front/4/9/490eb213-9ae2-4b45-abec-6f1dfc83792a.jpg",
+  "Mox Opal": "front/5/6/56001a36-126b-4c08-af98-a6cc4d84210e.jpg",
+  "Titania, Protector of Argoth": "front/7/3/732c208b-cd9e-48a9-9b9d-aba63066ba53.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -5639,7 +5641,7 @@
    "bracket": "MOD",
    "colores": "",
    "estrategia": null,
-   "carta": "Cranial Plating"
+   "carta": "Mox Opal"
   },
   {
    "nombre": "Izzet Prowess",
@@ -5667,7 +5669,7 @@
    "bracket": "MOD",
    "colores": "WU",
    "estrategia": null,
-   "carta": "Teferi, Time Raveler"
+   "carta": "Murktide Regent"
   },
   {
    "nombre": "Grixis Reanimator",
@@ -5681,7 +5683,14 @@
    "bracket": "MOD",
    "colores": "G",
    "estrategia": null,
-   "carta": "Elvish Archdruid"
+   "carta": "Titania, Protector of Argoth"
+  },
+  {
+   "nombre": "Brew propio",
+   "bracket": "MOD",
+   "colores": "",
+   "estrategia": null,
+   "carta": "icono:💩"
   }
  ],
  "resultados": [
@@ -8522,7 +8531,7 @@
   {
    "torneo": "2026-12-20-KINGOFCARDS-MOD",
    "jugador": "Jose Vasquez",
-   "comandante": "Desconocido",
+   "comandante": "Brew propio",
    "estrategia": null,
    "puesto": 9,
    "puntos": 6,
