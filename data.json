@@ -4724,7 +4724,8 @@
   "Titania, Protector of Argoth": "front/7/3/732c208b-cd9e-48a9-9b9d-aba63066ba53.jpg",
   "Dargo, the Shipwrecker": "front/5/c/5cd87cf8-4d5d-4aba-8dfa-800b1fb3799b.jpg",
   "Ikra Shidiqi, the Usurper": "front/a/6/a6fd7a8c-e0cd-4fb5-b492-8f3ef7579682.jpg",
-  "Karlov of the Ghost Council": "front/f/7/f7c41011-a9eb-451c-a76d-67d2dcf47c52.jpg"
+  "Karlov of the Ghost Council": "front/f/7/f7c41011-a9eb-451c-a76d-67d2dcf47c52.jpg",
+  "Zimone, Infinite Analyst": "front/6/0/605afac4-d2e5-4e68-97d2-3ac2ead5f3a9.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -5716,6 +5717,13 @@
    "nombre": "Karlov of the Ghost Council",
    "bracket": "B5",
    "colores": "WB",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Zimone, Infinite Analyst",
+   "bracket": "B5",
+   "colores": "UG",
    "estrategia": null,
    "carta": null
   }
@@ -8753,7 +8761,7 @@
   {
    "torneo": "2026-12-20-INTILINCE-B5",
    "jugador": "André",
-   "comandante": "Desconocido",
+   "comandante": "Zimone, Infinite Analyst",
    "estrategia": null,
    "puesto": 11,
    "puntos": 0,
