@@ -4725,7 +4725,9 @@
   "Dargo, the Shipwrecker": "front/5/c/5cd87cf8-4d5d-4aba-8dfa-800b1fb3799b.jpg",
   "Ikra Shidiqi, the Usurper": "front/a/6/a6fd7a8c-e0cd-4fb5-b492-8f3ef7579682.jpg",
   "Karlov of the Ghost Council": "front/f/7/f7c41011-a9eb-451c-a76d-67d2dcf47c52.jpg",
-  "Zimone, Infinite Analyst": "front/6/0/605afac4-d2e5-4e68-97d2-3ac2ead5f3a9.jpg"
+  "Zimone, Infinite Analyst": "front/6/0/605afac4-d2e5-4e68-97d2-3ac2ead5f3a9.jpg",
+  "The Gitrog Monster": "front/5/7/5790dd89-2be5-4a77-9450-2d3c1422bfc9.jpg",
+  "Urza, Lord Protector": "front/8/a/8aefe8bd-216a-4ec1-9362-3f9dbf7fd083.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -5744,6 +5746,34 @@
    "nombre": "Zimone, Infinite Analyst",
    "bracket": "B5",
    "colores": "UG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Frodo, Adventurous Hobbit + Sam, Loyal Attendant",
+   "bracket": "B5",
+   "colores": "WBG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "The Gitrog Monster",
+   "bracket": "B5",
+   "colores": "BG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Urza, Lord Protector",
+   "bracket": "B5",
+   "colores": "WU",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Valgavoth, Harrower of Souls",
+   "bracket": "B5",
+   "colores": "BR",
    "estrategia": null,
    "carta": null
   }
@@ -8833,7 +8863,7 @@
   {
    "torneo": "2026-08-30-INTILINCE-B5",
    "jugador": "Uber Aguirre",
-   "comandante": "Desconocido",
+   "comandante": "Frodo, Adventurous Hobbit + Sam, Loyal Attendant",
    "estrategia": null,
    "puesto": 4,
    "puntos": 4,
@@ -8898,7 +8928,7 @@
   {
    "torneo": "2026-09-06-INTILINCE-B5",
    "jugador": "Fabian",
-   "comandante": "Desconocido",
+   "comandante": "The Gitrog Monster",
    "estrategia": null,
    "puesto": 3,
    "puntos": 8,
@@ -8924,7 +8954,7 @@
   {
    "torneo": "2026-09-06-INTILINCE-B5",
    "jugador": "Uber Aguirre",
-   "comandante": "Desconocido",
+   "comandante": "Frodo, Adventurous Hobbit + Sam, Loyal Attendant",
    "estrategia": null,
    "puesto": 5,
    "puntos": 6,
@@ -8975,8 +9005,8 @@
   },
   {
    "torneo": "2026-08-30-INTILINCE-B5",
-   "jugador": "David Cueva",
-   "comandante": "Desconocido",
+   "jugador": "David",
+   "comandante": "Urza, Lord Protector",
    "estrategia": null,
    "puesto": 7,
    "puntos": null,
@@ -8988,8 +9018,8 @@
   },
   {
    "torneo": "2026-08-30-INTILINCE-B5",
-   "jugador": "Jorge Huaytan",
-   "comandante": "Desconocido",
+   "jugador": "Jorge Okamura",
+   "comandante": "Valgavoth, Harrower of Souls",
    "estrategia": null,
    "puesto": 8,
    "puntos": null,
