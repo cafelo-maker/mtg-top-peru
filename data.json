@@ -4721,7 +4721,10 @@
   "Elvish Archdruid": "front/0/0/006ff5a3-355b-4a7d-b402-bb3c8d32a585.jpg",
   "Cori-Steel Cutter": "front/4/9/490eb213-9ae2-4b45-abec-6f1dfc83792a.jpg",
   "Mox Opal": "front/5/6/56001a36-126b-4c08-af98-a6cc4d84210e.jpg",
-  "Titania, Protector of Argoth": "front/7/3/732c208b-cd9e-48a9-9b9d-aba63066ba53.jpg"
+  "Titania, Protector of Argoth": "front/7/3/732c208b-cd9e-48a9-9b9d-aba63066ba53.jpg",
+  "Dargo, the Shipwrecker": "front/5/c/5cd87cf8-4d5d-4aba-8dfa-800b1fb3799b.jpg",
+  "Ikra Shidiqi, the Usurper": "front/a/6/a6fd7a8c-e0cd-4fb5-b492-8f3ef7579682.jpg",
+  "Karlov of the Ghost Council": "front/f/7/f7c41011-a9eb-451c-a76d-67d2dcf47c52.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -4734,7 +4737,7 @@
   "tymna-the-weaver",
   "winota-joiner-of-forces"
  ],
- "generado": "2026-12-20",
+ "generado": "2026-12-21",
  "torneos": [
   {
    "id": "2026-11-22-INTILINCE-B5",
@@ -4904,6 +4907,16 @@
    "ciudad": "Lima",
    "jugadores": 13,
    "tipo": "Modern",
+   "link": null
+  },
+  {
+   "id": "2026-12-20-INTILINCE-B5",
+   "fecha": "2026-12-20",
+   "bracket": "B5",
+   "tienda": "IntiTech Lince",
+   "ciudad": "Lima",
+   "jugadores": 11,
+   "tipo": "cEDH",
    "link": null
   }
  ],
@@ -5691,6 +5704,20 @@
    "colores": "",
    "estrategia": null,
    "carta": "icono:💩"
+  },
+  {
+   "nombre": "Dargo, the Shipwrecker + Ikra Shidiqi, the Usurper",
+   "bracket": "B5",
+   "colores": "BRG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Karlov of the Ghost Council",
+   "bracket": "B5",
+   "colores": "WB",
+   "estrategia": null,
+   "carta": null
   }
  ],
  "resultados": [
@@ -8592,6 +8619,149 @@
    "dr": null,
    "lista": null,
    "vpo": 52
+  },
+  {
+   "torneo": "2026-12-20-INTILINCE-B5",
+   "jugador": "José Zavala",
+   "comandante": "Dargo, the Shipwrecker + Ikra Shidiqi, the Usurper",
+   "estrategia": null,
+   "puesto": 1,
+   "puntos": 12,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 34.44
+  },
+  {
+   "torneo": "2026-12-20-INTILINCE-B5",
+   "jugador": "Eduardo Barrenechea",
+   "comandante": "Rograkh, Son of Rohgahh + Thrasios, Triton Hero",
+   "estrategia": null,
+   "puesto": 2,
+   "puntos": 8,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 35.56
+  },
+  {
+   "torneo": "2026-12-20-INTILINCE-B5",
+   "jugador": "Carlo",
+   "comandante": "Magda, Brazen Outlaw",
+   "estrategia": null,
+   "puesto": 3,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 43.81
+  },
+  {
+   "torneo": "2026-12-20-INTILINCE-B5",
+   "jugador": "Cafelo",
+   "comandante": "Sythis, Harvest's Hand",
+   "estrategia": null,
+   "puesto": 4,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 37.14
+  },
+  {
+   "torneo": "2026-12-20-INTILINCE-B5",
+   "jugador": "Antonio H",
+   "comandante": "Kinnan, Bonder Prodigy",
+   "estrategia": null,
+   "puesto": 5,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 37.14
+  },
+  {
+   "torneo": "2026-12-20-INTILINCE-B5",
+   "jugador": "Jorge Ayala (Necro)",
+   "comandante": "Stella Lee, Wild Card",
+   "estrategia": null,
+   "puesto": 6,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 25.71
+  },
+  {
+   "torneo": "2026-12-20-INTILINCE-B5",
+   "jugador": "Pedro Andrade",
+   "comandante": "Sen Triplets",
+   "estrategia": null,
+   "puesto": 7,
+   "puntos": 0,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 41.9
+  },
+  {
+   "torneo": "2026-12-20-INTILINCE-B5",
+   "jugador": "Julio Asmat",
+   "comandante": "Rograkh, Son of Rohgahh + Thrasios, Triton Hero",
+   "estrategia": null,
+   "puesto": 8,
+   "puntos": 0,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 40
+  },
+  {
+   "torneo": "2026-12-20-INTILINCE-B5",
+   "jugador": "Kevin",
+   "comandante": "Karlov of the Ghost Council",
+   "estrategia": null,
+   "puesto": 9,
+   "puntos": 0,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 34.29
+  },
+  {
+   "torneo": "2026-12-20-INTILINCE-B5",
+   "jugador": "James Martinez",
+   "comandante": "Sisay, Weatherlight Captain",
+   "estrategia": null,
+   "puesto": 10,
+   "puntos": 0,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 32.22
+  },
+  {
+   "torneo": "2026-12-20-INTILINCE-B5",
+   "jugador": "Andre Elias",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 11,
+   "puntos": 0,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 38
   }
  ]
 }
