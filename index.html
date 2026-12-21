@@ -714,7 +714,7 @@ const views = {
   },
   cmd(id){
     const name = [...new Set(DB.resultados.map(r=>r.comandante))].find(n => slug(n)===id); if(!name) return notFound();
-    const rs = DB.resultados.filter(r=>r.comandante===name).sort((a,b)=>Number(a.puesto)/(a.t.jugadores||1)-Number(b.puesto)/(b.t.jugadores||1) || (b.fecha||"").localeCompare(a.fecha||""));
+    const rs = DB.resultados.filter(r=>r.comandante===name).sort((a,b)=>(b.fecha||"").localeCompare(a.fecha||"") || DB.torneos.indexOf(b.t)-DB.torneos.indexOf(a.t) || Number(a.puesto)-Number(b.puesto));
     const brs = [...new Set(rs.map(r=>r.bracket))];
     const chips = brs.map(code => { const s = stats(code, "todo").rows.find(x=>x.name===name); if(!s) return "";
       return `<span><b>${s.n}</b> entradas</span><span><b>${pct(s.pres)}</b> del meta</span><span>Conversión <b>${pct(s.convAdj)}</b></span><span><b>${s.top}</b> ${s.top===1?"conversión":"conversiones"}</span><span>PR ajust. <b>${dec(s.prAdj)}</b></span><span><b>${s.wins}</b> ganados</span><span><b>${TIERNAME[s.tier]}</b></span>`; }).join("");
