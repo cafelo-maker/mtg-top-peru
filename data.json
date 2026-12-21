@@ -8794,7 +8794,7 @@
   {
    "torneo": "2026-08-30-INTILINCE-B5",
    "jugador": "Cafelo",
-   "comandante": "Desconocido",
+   "comandante": "Sythis, Harvest's Hand",
    "estrategia": null,
    "puesto": 1,
    "puntos": 8,
@@ -8859,7 +8859,7 @@
   {
    "torneo": "2026-08-30-INTILINCE-B5",
    "jugador": "Stefano Conroy",
-   "comandante": "Desconocido",
+   "comandante": "Ob Nixilis, Captive Kingpin",
    "estrategia": null,
    "puesto": 6,
    "puntos": 3,
@@ -8872,7 +8872,7 @@
   {
    "torneo": "2026-09-06-INTILINCE-B5",
    "jugador": "Cafelo",
-   "comandante": "Desconocido",
+   "comandante": "Sythis, Harvest's Hand",
    "estrategia": null,
    "puesto": 1,
    "puntos": 14,
@@ -8885,7 +8885,7 @@
   {
    "torneo": "2026-09-06-INTILINCE-B5",
    "jugador": "Stefano Conroy",
-   "comandante": "Desconocido",
+   "comandante": "Ob Nixilis, Captive Kingpin",
    "estrategia": null,
    "puesto": 2,
    "puntos": 10,
@@ -8972,6 +8972,32 @@
    "dr": null,
    "lista": null,
    "vpo": 31.33
+  },
+  {
+   "torneo": "2026-08-30-INTILINCE-B5",
+   "jugador": "David Cueva",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 7,
+   "puntos": null,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
+  },
+  {
+   "torneo": "2026-08-30-INTILINCE-B5",
+   "jugador": "Jorge Huaytan",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 8,
+   "puntos": null,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": null
   }
  ]
 }
