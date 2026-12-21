@@ -397,6 +397,17 @@ a.orow{color:var(--ink)}a.orow:hover{border-color:var(--accent)}
 .oseat .seat{font-size:11px;font-weight:700;color:var(--muted);width:16px}
 .oseat b{flex:1;min-width:0;overflow-wrap:anywhere}
 .oseat button{padding:0 12px}
+.convnote{border:1px solid var(--line);border-radius:12px;background:var(--surface);font-size:14px}
+.convnote>summary{cursor:pointer;padding:11px 14px;font-weight:600;list-style:none;display:flex;align-items:center;gap:10px}
+.convnote>summary::-webkit-details-marker{display:none}
+.convnote>summary::before{content:"?";flex:none;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;color:var(--accent);border:1.5px solid var(--accent)}
+.convnote>summary::after{content:"";flex:none;margin-left:auto;width:8px;height:8px;border:solid var(--muted);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.convnote[open]>summary::after{transform:translateY(2px) rotate(225deg)}
+.convnote>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:12px}
+.convnote .in{padding:0 14px 14px;color:var(--muted);max-width:76ch}
+.convnote p{margin:0 0 10px}.convnote p:last-child{margin:0}.convnote b{color:var(--ink)}
+.convnote ul{list-style:none;margin:0 0 10px;padding:0;display:flex;gap:8px;flex-wrap:wrap}
+.convnote li{padding:5px 10px;border-radius:8px;background:var(--surface2)}
 .oround{border:1px solid var(--line);border-radius:14px;padding:0 14px;background:rgba(255,255,255,.02)}
 .oround>summary{cursor:pointer;padding:12px 0;font-family:var(--title);font-weight:700}
 .oround[open]{padding-bottom:14px}
@@ -571,7 +582,7 @@ function enrich(){
     const t = tmap[r.torneo] || {}; r.t = t; r.bracket = t.bracket; r.fecha = t.fecha;
     const n = t.jugadores, p = Number(r.puesto);
     r.pr = (n>1 && p) ? 1 - (p-1)/(n-1) : null;
-    r.top = (n && p) ? (p <= Math.ceil(n/4) ? 1 : 0) : null;
+    r.top = (n && p) ? (p <= Math.max(3, Math.ceil(n/4)) ? 1 : 0) : null;
     r.win = p === 1 ? 1 : 0;
   });
 }
@@ -651,6 +662,15 @@ function tourCards(ts, strip){
       ${w?`<span class="win">${thumb(w.comandante)}<span style="min-width:0"><span style="color:var(--muted)">Ganó ${esc(w.jugador)}</span><br>${esc(w.comandante)}</span></span>`:""}</a>`; }).join("")}</div>`;
 }
 const LEGEND = `<div class="legend"><span>${tierBadge("S")}PR ajustado ≥ 0,65 y presencia ≥ 8%</span><span>${tierBadge("A")}PR ajustado ≥ 0,65, o ≥ 0,58 con presencia ≥ 5% o conversión ≥ 40%</span><span>${tierBadge("B")}PR ajustado ≥ 0,45</span><span>${tierBadge("C")}menos de 0,45</span></div>`;
+// Nota "¿Qué es la conversión?": en cada formato (abierta o cerrada se recuerda al filtrar) y en la página del mazo, con sus propios números
+let convOpen = false;
+function convNote(own){
+  return `<details class="convnote" ${convOpen?"open":""} ontoggle="convOpen=this.open"><summary>¿Qué es la conversión?</summary><div class="in">
+    <p>Mide qué tan seguido un mazo termina en el <b>primer cuarto de la tabla</b>, y como mínimo cuenta el <b>top 3</b>, los puestos premiados. Depende de cuántos jugaron:</p>
+    <ul><li>Hasta 12 jugadores: <b>top 3</b></li><li>16 jugadores: <b>top 4</b></li><li>32 jugadores: <b>top 8</b></li></ul>
+    <p>Se calcula así: <b>(conversiones + 1) / (entradas + 4)</b>. El ajuste evita que un mazo con un solo buen torneo aparezca con 100%: con 1 entrada y 1 conversión muestra 40%.</p>
+    ${own||""}</div></details>`;
+}
 const views = {
   inicio(){
     const nT = DB.torneos.length, nR = DB.resultados.length;
@@ -691,6 +711,7 @@ const views = {
       <p class="sub">${s.torneos.length} ${s.torneos.length===1?"torneo":"torneos"} · ${s.entries} entradas en el periodo${s.unknown?` · ${s.unknown} sin mazo conocido`:""}</p></section>
       ${lastT.length?`<section class="toptours"><div class="secthead"><h2>Últimos torneos</h2>${allT.length>3?`<a class="kicker" href="#torneos">Ver todos →</a>`:""}</div>${tourCards(lastT,true)}</section>`:""}
       <div class="secthead decks-h"><h2>Mazos</h2></div>
+      ${s.rows.length?convNote():""}
       <div class="toolbar">
         <div class="ctl"><span class="lbl">Colores</span><div class="manabtns ${colorFilter?"sel":""}">${["W","U","B","R","G"].map(c=>`<button class="mb ${c} ${colorFilter.includes(c)?"on":""}" data-mana="${c}" aria-pressed="${colorFilter.includes(c)}" aria-label="Color ${c}" title="${({W:"Blanco",U:"Azul",B:"Negro",R:"Rojo",G:"Verde"})[c]}">${manaIcon(c,"")}</button>`).join("")}</div></div>
         <div class="ctl"><label for="f-sort">Ordenar por</label><select id="f-sort">${opt("tier","Tier",sortBy)}${opt("pres","Popularidad",sortBy)}${opt("pr","Resultados (PR)",sortBy)}${opt("wins","Torneos ganados",sortBy)}</select></div>
@@ -699,7 +720,7 @@ const views = {
         <div class="ctl"><span class="lbl">Vista</span><div class="seg"><button data-view="cards" class="${viewMode==="cards"?"on":""}">Tarjetas</button><button data-view="table" class="${viewMode==="table"?"on":""}">Tabla</button></div></div>
       </div>
       <section>${viewMode==="table"?tierTable(rows,false,b.code):deckCards(rows)}${LEGEND}
-      <p class="note">Presencia = porcentaje de las entradas del formato que usan ese mazo. Conversión = qué tan seguido termina en el primer cuarto de la tabla, suavizado para no exagerar con pocos torneos. PR = puesto relativo: 1 es primer lugar y 0 el último. Un mazo recibe tier con 4 entradas en 2 torneos o más; antes queda en observación.</p></section>
+      <p class="note">Presencia = porcentaje de las entradas del formato que usan ese mazo. Conversión = qué tan seguido termina en el primer cuarto de la tabla (mínimo top 3), suavizado para no exagerar con pocos torneos. PR = puesto relativo: 1 es primer lugar y 0 el último. Un mazo recibe tier con 4 entradas en 2 torneos o más; antes queda en observación.</p></section>
       ${allT.length>3?`<section><h2>Todos los torneos</h2>${tourCards(allT)}</section>`:""}`;
   },
   torneo(id){
@@ -718,7 +739,10 @@ const views = {
     const brs = [...new Set(rs.map(r=>r.bracket))];
     const chips = brs.map(code => { const s = stats(code, "todo").rows.find(x=>x.name===name); if(!s) return "";
       return `<span><b>${s.n}</b> entradas</span><span><b>${pct(s.pres)}</b> del meta</span><span>Conversión <b>${pct(s.convAdj)}</b></span><span><b>${s.top}</b> ${s.top===1?"conversión":"conversiones"}</span><span>PR ajust. <b>${dec(s.prAdj)}</b></span><span><b>${s.wins}</b> ganados</span><span><b>${TIERNAME[s.tier]}</b></span>`; }).join("");
+    const own = brs.map(code => { const s = stats(code, "todo").rows.find(x=>x.name===name);
+      return s ? `<p><b>Este mazo${brs.length>1?` en ${esc(fmtName(code))}`:""}:</b> ${s.top} ${s.top===1?"conversión":"conversiones"} en ${s.n} ${s.n===1?"entrada":"entradas"}, (${s.top} + 1) / (${s.n} + 4) = <b>${pct(s.convAdj)}</b>.</p>` : ""; }).join("");
     return `<section class="banner">${cardArt(name)}<div><div class="kicker" style="color:#c9cdda">${esc(brs.map(fmtName).join(" · "))}</div><h1>${esc(name)}</h1>${pips(name)}<div class="chips">${chips}</div></div></section>
+      ${own?convNote(own):""}
       <section><h2>Resultados en torneos</h2><div class="rgrid">${rs.map(r=>`<a class="rcard" href="#torneo-${slug(r.torneo)}">
         <span class="top">${medal(r.puesto)}<b>${esc(r.jugador)}</b></span>
         <span>${esc(r.t.tipo||"Torneo")} @ ${esc(r.t.tienda)}</span><span class="meta">${fdate(r.fecha)}</span>
