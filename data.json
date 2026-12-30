@@ -4996,7 +4996,16 @@
   "Urza, Lord Protector": "front/8/a/8aefe8bd-216a-4ec1-9362-3f9dbf7fd083.jpg",
   "Witherbloom, the Balancer": "front/e/d/ed7b2361-97c6-49e2-bf0b-4770f4ffe2f0.jpg",
   "Isshin, Two Heavens as One": "front/a/0/a062a004-984e-4b62-960c-af7288f7a3e9.jpg",
-  "The Wise Mothman": "front/3/d/3d6d6944-a364-41c2-b824-7a1bf6ad0d1e.jpg"
+  "The Wise Mothman": "front/3/d/3d6d6944-a364-41c2-b824-7a1bf6ad0d1e.jpg",
+  "Venser, Corpse Puppet": "front/1/b/1b5b94b8-0420-40f2-b989-39cb43cff916.jpg",
+  "Zimone, Mystery Unraveler": "front/3/0/30f23588-5064-48d9-a271-039df757f8d2.jpg",
+  "Vren, the Relentless": "front/6/5/6506277d-f031-4db5-9d16-bf2389094785.jpg",
+  "Aurelia, the Law Above": "front/8/f/8f80c6e7-e9f9-4ca6-87f7-a52c96079e4a.jpg",
+  "Arahbo, Roar of the World": "front/8/1/81dc3d00-97cd-4549-b5a4-15a1e08767f5.jpg",
+  "Clavileño, First of the Blessed": "front/9/f/9f55b648-b1ec-407a-a0c7-7647755793d1.jpg",
+  "Liliana the Repentant": "front/1/e/1eb25a6c-d6b4-465d-990e-f1ab86b26b69.jpg",
+  "Cloud, Ex-SOLDIER": "front/0/7/07b4e4f8-6a31-4533-be51-668ce3ddc84f.jpg",
+  "Millicent, Restless Revenant": "front/2/b/2b86b538-0766-440d-a2cd-f5d5bfcfb010.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -5009,7 +5018,7 @@
   "tymna-the-weaver",
   "winota-joiner-of-forces"
  ],
- "generado": "2026-12-24",
+ "generado": "2026-12-30",
  "torneos": [
   {
    "id": "2026-08-30-INTILINCE-B5",
@@ -5218,6 +5227,16 @@
    "tienda": "IntiTech Miraflores",
    "ciudad": "Lima",
    "jugadores": 16,
+   "tipo": "Commander B2",
+   "link": null
+  },
+  {
+   "id": "2026-12-29-INTILINCE-B2",
+   "fecha": "2026-12-29",
+   "bracket": "B2",
+   "tienda": "IntiTech Lince",
+   "ciudad": "Lima",
+   "jugadores": 28,
    "tipo": "Commander B2",
    "link": null
   }
@@ -6074,6 +6093,83 @@
    "nombre": "The Wise Mothman",
    "bracket": "B2",
    "colores": "UBG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Karlov of the Ghost Council",
+   "bracket": "B2",
+   "colores": "WB",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Smaug the Magnificent",
+   "bracket": "B2",
+   "colores": "R",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Venser, Corpse Puppet",
+   "bracket": "B2",
+   "colores": "UB",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Zimone, Mystery Unraveler",
+   "bracket": "B2",
+   "colores": "UG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Vren, the Relentless",
+   "bracket": "B2",
+   "colores": "UB",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Aurelia, the Law Above",
+   "bracket": "B2",
+   "colores": "WR",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Arahbo, Roar of the World",
+   "bracket": "B2",
+   "colores": "GW",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Clavileño, First of the Blessed",
+   "bracket": "B2",
+   "colores": "WB",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Liliana the Repentant",
+   "bracket": "B2",
+   "colores": "B",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Cloud, Ex-SOLDIER",
+   "bracket": "B2",
+   "colores": "WRG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Millicent, Restless Revenant",
+   "bracket": "B2",
+   "colores": "WU",
    "estrategia": null,
    "carta": null
   }
@@ -9110,7 +9206,7 @@
   },
   {
    "torneo": "2026-12-20-INTILINCE-B5",
-   "jugador": "André",
+   "jugador": "André Sirai",
    "comandante": "Zimone, Infinite Analyst",
    "estrategia": null,
    "puesto": 11,
@@ -9536,6 +9632,370 @@
    "dr": null,
    "lista": null,
    "vpo": null
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Cafelo",
+   "comandante": "Raffine, Scheming Seer",
+   "estrategia": null,
+   "puesto": 1,
+   "puntos": 16,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 44.61
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Tefo",
+   "comandante": "Ashling, the Limitless",
+   "estrategia": null,
+   "puesto": 2,
+   "puntos": 15,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 39.78
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Kevin Puente",
+   "comandante": "Karlov of the Ghost Council",
+   "estrategia": null,
+   "puesto": 3,
+   "puntos": 12,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 38.04
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Gunter Burghardt",
+   "comandante": "Ghalta, Primal Hunger",
+   "estrategia": null,
+   "puesto": 4,
+   "puntos": 12,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 37.83
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Pedro Andrade",
+   "comandante": "Sen Triplets",
+   "estrategia": null,
+   "puesto": 5,
+   "puntos": 11,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 43.78
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Royalito McRoyal",
+   "comandante": "Sergeant John Benton",
+   "estrategia": null,
+   "puesto": 6,
+   "puntos": 11,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 43.28
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Vash",
+   "comandante": "Abomination of Llanowar",
+   "estrategia": null,
+   "puesto": 7,
+   "puntos": 10,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 42.33
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Bruce",
+   "comandante": "Venser, Corpse Puppet",
+   "estrategia": null,
+   "puesto": 8,
+   "puntos": 9,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 39.17
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Enzo Pizzino",
+   "comandante": "Bello, Bard of the Brambles",
+   "estrategia": null,
+   "puesto": 9,
+   "puntos": 8,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 46.11
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "André Sirai",
+   "comandante": "Zimone, Mystery Unraveler",
+   "estrategia": null,
+   "puesto": 10,
+   "puntos": 7,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 41.43
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Spencer",
+   "comandante": "Ureni of the Unwritten",
+   "estrategia": null,
+   "puesto": 11,
+   "puntos": 7,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 38.44
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Jean Chia",
+   "comandante": "Cloud, Ex-SOLDIER",
+   "estrategia": null,
+   "puesto": 12,
+   "puntos": 7,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 34.76
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Rodolfo",
+   "comandante": "Vren, the Relentless",
+   "estrategia": null,
+   "puesto": 13,
+   "puntos": 7,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 31.96
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Martin Segura",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 14,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 41.28
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Luis Acevedo (Sapito)",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 15,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 39.58
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Santiago Blas",
+   "comandante": "Smaug the Magnificent",
+   "estrategia": null,
+   "puesto": 16,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 37.33
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Sergio Morales",
+   "comandante": "Bria, Riptide Rogue",
+   "estrategia": null,
+   "puesto": 17,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 36.43
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Leonardo Flores",
+   "comandante": "Aurelia, the Law Above",
+   "estrategia": null,
+   "puesto": 18,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 36.19
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Plátano Plátano",
+   "comandante": "Pantlaza, Sun-Favored",
+   "estrategia": null,
+   "puesto": 19,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 38.39
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Edson Cortez",
+   "comandante": "Arahbo, Roar of the World",
+   "estrategia": null,
+   "puesto": 20,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 36.15
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Renato",
+   "comandante": "Hakbal of the Surging Soul",
+   "estrategia": null,
+   "puesto": 21,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 35.67
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Geraldine",
+   "comandante": "Clavileño, First of the Blessed",
+   "estrategia": null,
+   "puesto": 22,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 35.33
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Raymi Jose Alosilla Cuba",
+   "comandante": "Sidisi, Brood Tyrant",
+   "estrategia": null,
+   "puesto": 23,
+   "puntos": 5,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 32.86
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Toñito",
+   "comandante": "Krenko, Mob Boss",
+   "estrategia": null,
+   "puesto": 24,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 40.54
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Fernando Olano",
+   "comandante": "Millicent, Restless Revenant",
+   "estrategia": null,
+   "puesto": 25,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 38.11
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Rickard Ponce",
+   "comandante": "Liliana the Repentant",
+   "estrategia": null,
+   "puesto": 26,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 35.18
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Felipe Bernales",
+   "comandante": "Helga, Skittish Seer",
+   "estrategia": null,
+   "puesto": 27,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 33.96
+  },
+  {
+   "torneo": "2026-12-29-INTILINCE-B2",
+   "jugador": "Chachir",
+   "comandante": "Muldrotha, the Gravetide",
+   "estrategia": null,
+   "puesto": 28,
+   "puntos": 3,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 34.5
   }
  ]
 }
