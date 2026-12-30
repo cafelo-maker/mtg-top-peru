@@ -5005,7 +5005,8 @@
   "Clavileño, First of the Blessed": "front/9/f/9f55b648-b1ec-407a-a0c7-7647755793d1.jpg",
   "Liliana the Repentant": "front/1/e/1eb25a6c-d6b4-465d-990e-f1ab86b26b69.jpg",
   "Cloud, Ex-SOLDIER": "front/0/7/07b4e4f8-6a31-4533-be51-668ce3ddc84f.jpg",
-  "Millicent, Restless Revenant": "front/2/b/2b86b538-0766-440d-a2cd-f5d5bfcfb010.jpg"
+  "Millicent, Restless Revenant": "front/2/b/2b86b538-0766-440d-a2cd-f5d5bfcfb010.jpg",
+  "Quintorius, History Chaser": "front/0/7/0742f19d-179c-43c4-ab95-4160c56b4384.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -6170,6 +6171,13 @@
    "nombre": "Millicent, Restless Revenant",
    "bracket": "B2",
    "colores": "WU",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Quintorius, History Chaser",
+   "bracket": "B2",
+   "colores": "WR",
    "estrategia": null,
    "carta": null
   }
@@ -9805,7 +9813,7 @@
   {
    "torneo": "2026-12-29-INTILINCE-B2",
    "jugador": "Martin Segura",
-   "comandante": "Desconocido",
+   "comandante": "Urza, Chief Artificer",
    "estrategia": null,
    "puesto": 14,
    "puntos": 6,
@@ -9818,7 +9826,7 @@
   {
    "torneo": "2026-12-29-INTILINCE-B2",
    "jugador": "Luis Acevedo (Sapito)",
-   "comandante": "Desconocido",
+   "comandante": "Quintorius, History Chaser",
    "estrategia": null,
    "puesto": 15,
    "puntos": 6,
