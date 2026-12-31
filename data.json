@@ -5006,7 +5006,9 @@
   "Liliana the Repentant": "front/1/e/1eb25a6c-d6b4-465d-990e-f1ab86b26b69.jpg",
   "Cloud, Ex-SOLDIER": "front/0/7/07b4e4f8-6a31-4533-be51-668ce3ddc84f.jpg",
   "Millicent, Restless Revenant": "front/2/b/2b86b538-0766-440d-a2cd-f5d5bfcfb010.jpg",
-  "Quintorius, History Chaser": "front/0/7/0742f19d-179c-43c4-ab95-4160c56b4384.jpg"
+  "Quintorius, History Chaser": "front/0/7/0742f19d-179c-43c4-ab95-4160c56b4384.jpg",
+  "Klothys, God of Destiny": "front/5/b/5b3c393c-3596-4bd9-a553-e0b03c2eb950.jpg",
+  "Rielle, the Everwise": "front/5/f/5f03c944-1929-4cb2-a373-d57eefa29ed1.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -5019,7 +5021,7 @@
   "tymna-the-weaver",
   "winota-joiner-of-forces"
  ],
- "generado": "2026-12-30",
+ "generado": "2026-12-31",
  "torneos": [
   {
    "id": "2026-08-30-INTILINCE-B5",
@@ -5239,6 +5241,16 @@
    "ciudad": "Lima",
    "jugadores": 28,
    "tipo": "Commander B2",
+   "link": null
+  },
+  {
+   "id": "2026-12-30-INTILINCE-DC",
+   "fecha": "2026-12-30",
+   "bracket": "DC",
+   "tienda": "IntiTech Lince",
+   "ciudad": "Lima",
+   "jugadores": 8,
+   "tipo": "Duel Commander",
    "link": null
   }
  ],
@@ -6178,6 +6190,27 @@
    "nombre": "Quintorius, History Chaser",
    "bracket": "B2",
    "colores": "WR",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Klothys, God of Destiny",
+   "bracket": "DC",
+   "colores": "RG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Tivit, Seller of Secrets",
+   "bracket": "DC",
+   "colores": "WUB",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Rielle, the Everwise",
+   "bracket": "DC",
+   "colores": "UR",
    "estrategia": null,
    "carta": null
   }
@@ -10004,6 +10037,110 @@
    "dr": null,
    "lista": null,
    "vpo": 34.5
+  },
+  {
+   "torneo": "2026-12-30-INTILINCE-DC",
+   "jugador": "Diego Paredes",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 1,
+   "puntos": 7,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 59.1
+  },
+  {
+   "torneo": "2026-12-30-INTILINCE-DC",
+   "jugador": "José Zavala",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 2,
+   "puntos": 7,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 48
+  },
+  {
+   "torneo": "2026-12-30-INTILINCE-DC",
+   "jugador": "James Martinez",
+   "comandante": "Desconocido",
+   "estrategia": null,
+   "puesto": 3,
+   "puntos": 6,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 51.9
+  },
+  {
+   "torneo": "2026-12-30-INTILINCE-DC",
+   "jugador": "Diego Guevara",
+   "comandante": "Tivit, Seller of Secrets",
+   "estrategia": null,
+   "puesto": 4,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 44.2
+  },
+  {
+   "torneo": "2026-12-30-INTILINCE-DC",
+   "jugador": "Jonathan Alvarado",
+   "comandante": "Klothys, God of Destiny",
+   "estrategia": null,
+   "puesto": 5,
+   "puntos": 4,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 33.1
+  },
+  {
+   "torneo": "2026-12-30-INTILINCE-DC",
+   "jugador": "Reiser Sánchez",
+   "comandante": "Norman Osborn // Green Goblin",
+   "estrategia": null,
+   "puesto": 6,
+   "puntos": 3,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 63
+  },
+  {
+   "torneo": "2026-12-30-INTILINCE-DC",
+   "jugador": "Cafelo",
+   "comandante": "Cloud, Midgar Mercenary",
+   "estrategia": null,
+   "puesto": 7,
+   "puntos": 2,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 55.6
+  },
+  {
+   "torneo": "2026-12-30-INTILINCE-DC",
+   "jugador": "Gonzalo Chavez",
+   "comandante": "Rielle, the Everwise",
+   "estrategia": null,
+   "puesto": 8,
+   "puntos": 0,
+   "v": null,
+   "e": null,
+   "dr": null,
+   "lista": null,
+   "vpo": 55.6
   }
  ]
 }
