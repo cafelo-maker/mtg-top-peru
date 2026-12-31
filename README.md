@@ -1,6 +1,6 @@
 # MTG Top Perú
 
-Metagame local de Magic: The Gathering en Perú (cEDH, Commander B2, Duel Commander, Standard y Pauper), armado con los standings finales de cada torneo.
+Metagame local de Magic: The Gathering en Perú (cEDH, Commander B2, Duel Commander, Standard, Modern y Pauper), armado con los standings finales de cada torneo.
 
 Sitio estático: `index.html` lee `data.json`. Las miniaturas están en `img/`.
 
