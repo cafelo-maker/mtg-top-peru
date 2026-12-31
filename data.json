@@ -5008,7 +5008,10 @@
   "Millicent, Restless Revenant": "front/2/b/2b86b538-0766-440d-a2cd-f5d5bfcfb010.jpg",
   "Quintorius, History Chaser": "front/0/7/0742f19d-179c-43c4-ab95-4160c56b4384.jpg",
   "Klothys, God of Destiny": "front/5/b/5b3c393c-3596-4bd9-a553-e0b03c2eb950.jpg",
-  "Rielle, the Everwise": "front/5/f/5f03c944-1929-4cb2-a373-d57eefa29ed1.jpg"
+  "Rielle, the Everwise": "front/5/f/5f03c944-1929-4cb2-a373-d57eefa29ed1.jpg",
+  "Atraxa, Grand Unifier": "front/4/a/4a1f905f-1d55-4d02-9d24-e58070793d3f.jpg",
+  "Aminatou, the Fateshifter": "front/b/c/bc010302-e715-4946-89eb-a214e0b836ba.jpg",
+  "Slimefoot and Squee": "front/9/e/9e449e38-6f03-4316-8ebc-d0faf79d6bc7.jpg"
  },
  "imagenes": [
   "etali-primal-conqueror",
@@ -6211,6 +6214,27 @@
    "nombre": "Rielle, the Everwise",
    "bracket": "DC",
    "colores": "UR",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Atraxa, Grand Unifier",
+   "bracket": "DC",
+   "colores": "WUBG",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Aminatou, the Fateshifter",
+   "bracket": "DC",
+   "colores": "WUB",
+   "estrategia": null,
+   "carta": null
+  },
+  {
+   "nombre": "Slimefoot and Squee",
+   "bracket": "DC",
+   "colores": "BRG",
    "estrategia": null,
    "carta": null
   }
@@ -10040,8 +10064,8 @@
   },
   {
    "torneo": "2026-12-30-INTILINCE-DC",
-   "jugador": "Diego Paredes",
-   "comandante": "Desconocido",
+   "jugador": "Diego Paredes (Astro)",
+   "comandante": "Atraxa, Grand Unifier",
    "estrategia": null,
    "puesto": 1,
    "puntos": 7,
@@ -10054,7 +10078,7 @@
   {
    "torneo": "2026-12-30-INTILINCE-DC",
    "jugador": "José Zavala",
-   "comandante": "Desconocido",
+   "comandante": "Aminatou, the Fateshifter",
    "estrategia": null,
    "puesto": 2,
    "puntos": 7,
@@ -10067,7 +10091,7 @@
   {
    "torneo": "2026-12-30-INTILINCE-DC",
    "jugador": "James Martinez",
-   "comandante": "Desconocido",
+   "comandante": "Slimefoot and Squee",
    "estrategia": null,
    "puesto": 3,
    "puntos": 6,
